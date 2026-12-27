@@ -1,11 +1,11 @@
-import { ARC_RAIDERS_IMAGE_URLS } from '../arcRaidersImageUrls';
+import { DayZ_IMAGE_URLS } from '../DayZImageUrls';
 
 /**
  * Blog card covers — same three in-raid masters as product flip cards only.
- * (Hero carousel and article bodies use arc-raiders-raid / arc-raiders-operator assets.)
+ * (Hero carousel and article bodies use DayZ-raid / DayZ-operator assets.)
  */
 export const BLOG_GUIDE_COVER_IMAGES = [
-  ...ARC_RAIDERS_IMAGE_URLS.slice(0, 4),
+  ...DayZ_IMAGE_URLS.slice(0, 4),
 ] as const;
 
 function hashSlug(slug: string): number {
@@ -22,7 +22,7 @@ export function resolveBlogGuideCover(slug: string, _current?: string): string {
 }
 
 export function defaultBlogCoverAlt(title: string): string {
-  return `ARC Raiders raid image for ${title}`;
+  return `DayZ raid image for ${title}`;
 }
 
 export function resolveBlogOgImage(image: string): string {

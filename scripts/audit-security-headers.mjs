@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const base = (process.argv[2] ?? 'https://cheatsarcraiders.net').replace(/\/$/, '');
+const base = (process.argv[2] ?? 'https://dayz-hacks.net').replace(/\/$/, '');
 const url = `${base}/`;
 
 const EXPECTED = [

@@ -61,22 +61,22 @@ export interface ProductPage {
     "hwid",
     "eac-error",
     "patch-day",
-    "arc-raiders-anti-cheat-undetected",
+    "DayZ-anti-cheat-undetected",
   ],
   ugc: ["eac-error", "hwid", "buy-guide"],
   "unlock-all": ["skins", "features", "stream-proof"],
 };
-const productBase = "/products/arc-raiders-cheats/";
+const productBase = "/products/dayz-cheats/";
 const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "01",
     title: "Review current status",
-    desc: "Check the status line on cheatsarcraiders.net and Discord #status before purchase, especially after a ARC Raiders patch or client update.",
+    desc: "Check the status line on dayz-hacks.net and Discord #status before purchase, especially after a DayZ patch or client update.",
   },
   {
     num: "02",
     title: "Choose your access tier",
-    desc: "Select Lite or Pro ARC Raiders cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
+    desc: "Select Lite or Pro DayZ cheats, or the utility that matches your goal. Review the feature list before checkout via our checkout.",
   },
   {
     num: "03",
@@ -86,22 +86,22 @@ const defaultAcquisitionSteps: AcquisitionStep[] = [
   {
     num: "04",
     title: "Follow guided setup",
-    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each ARC Raiders update before using third-party software.",
+    desc: "Follow the setup guide supplied with your order. Confirm compatibility with support after each DayZ update before using third-party software.",
   },
 ];
 function acquisitionFor(productName: string): ProductAcquisition {
   return { title: `How to get ${productName}`, steps: defaultAcquisitionSteps };
 }
 const sharedGoodToKnow =
-  "ARC Raiders and Easy Anti-Cheat can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
+  "DayZ and BattlEye can change after updates. Ask support to confirm current module availability and Windows compatibility before purchase or use.";
 const sharedLimitations =
-  "Third-party software can violate Steam and ARC Raiders rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
+  "Third-party software can violate Steam and DayZ rules and lead to account action. Compatibility and availability can change after game, anti-cheat or Windows updates.";
 const wtSystemRequirements: SystemRequirement[] = [
   {
     icon: "reqWindows",
     text: "Supported 64-bit edition of Windows 10 or Windows 11.",
   },
-  { icon: "reqSteam", text: "ARC Raiders on Steam for Windows PC with current updates installed." },
+  { icon: "reqSteam", text: "DayZ on Steam for Windows PC with current updates installed." },
   {
     icon: "reqSettings",
     text: "Administrator access for loader installation and patch updates.",
@@ -112,10 +112,24 @@ const wtSystemRequirements: SystemRequirement[] = [
   },
   {
     icon: "reqCpu",
-    text: "A system that meets ARC Raiders published hardware requirements.",
+    text: "A system that meets DayZ published hardware requirements.",
   },
 ];
 type GalleryKey = keyof typeof galleryRaw;
+const galleryAltByKey: Record<GalleryKey, string> = {
+  gpMapHack: "DayZ product gallery image for map overlay settings",
+  gpScripts: "DayZ product gallery image for aim configuration settings",
+  gpZoomHack: "DayZ product gallery image for player awareness overlay",
+  gpSkinChanger: "DayZ product gallery image for cosmetic preview",
+  gpAutoKill: "DayZ product gallery image for combat assist settings",
+  gpFarmBot: "DayZ product gallery image for route and utility settings",
+  gpPlayerEsp: "DayZ product gallery image for player ESP settings",
+  gpGroundEsp: "DayZ product gallery image for ground awareness settings",
+  gpMenuVisuals: "DayZ product gallery image for visual settings overview",
+  gpMenuWorld: "DayZ product gallery image for world overlay settings",
+  gpmenuAimbot: "DayZ product gallery image for aim control settings",
+  gpMenuMisc: "DayZ product gallery image for miscellaneous utility settings",
+};
 const galleryRaw = {
   gpMapHack: {
     src: gameplayImages.mapOverlayIcon.src,
@@ -195,7 +209,7 @@ function slide(...keys: GalleryKey[]): ProductSlide[] {
     const item = galleryRaw[k];
     return {
       src: item.src,
-      alt: item.alt,
+      alt: galleryAltByKey[k],
       caption: item.caption,
       captionDesc: item.captionDesc,
     };
@@ -206,13 +220,13 @@ function slugFromHref(href: string): string {
     .replace(productBase, "")
     .replace(/^\//, "")
     .replace(/\/$/, "");
-  return segment || "arcRaiders";
+  return segment || "DayZ";
 }
 const tierAbout: Record<string, ProductPage["about"]> = {
   lite: [
     {
       type: "p",
-      text: "ARC Raiders Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
+      text: "DayZ Lite focuses on awareness features such as player markers and distance information. Confirm the current module list and supported modes before choosing a plan.",
     },
     { type: "h2", text: "Low-profile by design" },
     {
@@ -223,7 +237,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   pro: [
     {
       type: "p",
-      text: "ARC Raiders Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
+      text: "DayZ Pro is listed as the tier with aim controls in addition to Lite awareness features. Review the current target, FOV and smoothing options with support before purchase.",
     },
     { type: "h2", text: "Match tools + awareness combined" },
     {
@@ -234,7 +248,7 @@ const tierAbout: Record<string, ProductPage["about"]> = {
   elite: [
     {
       type: "p",
-      text: "arc raiders Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
+      text: "DayZ Elite is the private build for players who want everything, objective helpers, combat assist, skin cosmetics, full ESP suite and direct developer support. Limited slots keep the build maintainable and patch cycles fast.",
     },
     { type: "h2", text: "Use Elite responsibly" },
     {
@@ -286,7 +300,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "When you need it" },
     {
       type: "p",
-      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/arc-raiders-cheats/ugc/) instead.",
+      text: "Use when fresh Steam on Windows PC accounts fail instantly on one PC but work elsewhere, classic hardware ban enforcement after an game ban action. Do not use for account-only bans; see [UGC](/products/dayz-cheats/ugc/) instead.",
     },
     { type: "h2", text: "Full workflow" },
     {
@@ -303,7 +317,7 @@ const utilityBodies: Record<string, ProductPage["body"]> = {
     { type: "h2", text: "Realistic expectations" },
     {
       type: "p",
-      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for ARC Raiders team review. Pair with [HWID Spoofer](/products/arc-raiders-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
+      text: "Some game bans cannot be reversed. UGC organizes evidence and follow-ups for DayZ team review. Pair with [HWID Spoofer](/products/dayz-cheats/hwid-spoofer/) when hardware is flagged, or a new account when reputation is burned.",
     },
   ],
   "unlock-all": [
@@ -353,9 +367,9 @@ const productContent: Record<
       "Patch auto-updater",
     ],
     overview: {
-      title: "Built around a clear ARC Raiders awareness workflow",
+      title: "Built around a clear DayZ awareness workflow",
       paragraphs: [
-        "ARC Raiders Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
+        "DayZ Lite is the awareness tier. The listing covers player markers, distance labels and radar-style views without aim assist. Confirm the current module list and supported modes before choosing it.",
         "Use the product details and support channel to check current compatibility, delivery and settings. No overlay eliminates account or detection risk.",
       ],
     },
@@ -383,9 +397,9 @@ const productContent: Record<
       "Discord operator support",
     ],
     overview: {
-      title: "Built around a clear ARC Raiders match workflow",
+      title: "Built around a clear DayZ match workflow",
       paragraphs: [
-        "ARC Raiders Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
+        "DayZ Pro is listed with aim controls alongside Lite awareness features. Check the current activation, FOV, smoothing and target-selection options with support.",
         "Save a baseline configuration and verify compatibility after updates. The availability of any module can change, and no setting removes account risk.",
       ],
     },
@@ -420,17 +434,17 @@ const productContent: Record<
       "Private slot access",
     ],
     overview: {
-      title: "Built around a full ARC Raiders operator workflow",
+      title: "Built around a full DayZ operator workflow",
       paragraphs: [
         "Elite tier is the top match package on this site, every Lite and Pro module plus objective helpers, skin cosmetics, priority patch delivery and the full ESP suite.",
-        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on cheatsarcraiders.net before purchase.",
+        "Elite slots are limited so patch cycles stay fast and builds stay maintainable. Direct dev support in Discord helps you tune conservative profiles before joining Community servers or Competitive matches. Check the status banner on dayz-hacks.net before purchase.",
       ],
     },
   },
   "hwid-spoofer": {
     images: slide("gpMenuVisuals", "gpGroundEsp", "gpMenuMisc"),
     goodToKnow:
-      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching ARC Raiders.",
+      "Run the compatibility scan in the portal before spoofing. Create a Windows restore point first. Verify identifiers changed after a cold reboot before launching DayZ.",
     limitations:
       "Spoofing does not help account-only bans. Never stack two spoof tools. Shared or work PCs may not be suitable. You accept all risk from driver-level changes.",
     systemRequirements: [
@@ -444,7 +458,7 @@ const productContent: Record<
       },
       {
         icon: "reqShieldGuide",
-        text: "Follow the portal setup guide before launching ARC Raiders after spoofing.",
+        text: "Follow the portal setup guide before launching DayZ after spoofing.",
       },
       {
         icon: "reqWifi",
@@ -466,8 +480,8 @@ const productContent: Record<
     overview: {
       title: "Built around a clear hardware recovery workflow",
       paragraphs: [
-        "This arc raiders HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
-        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from cheatsarcraiders.net before joining a match.",
+        "This DayZ HWID spoofer helps players recover when EAC flags PC hardware but the Steam on Windows PC account is still clean. Disk and MAC profile tools ship with a restore-point checklist, compatibility scan, and post-spoof verification steps.",
+        "Use this path when fresh accounts fail instantly on one machine but work elsewhere, not for account-only bans. After spoofing, load a conservative cheat profile from dayz-hacks.net before joining a match.",
       ],
     },
   },
@@ -480,7 +494,7 @@ const productContent: Record<
     systemRequirements: [
       {
         icon: "reqMailOrder",
-        text: "Order email used at checkout on cheatsarcraiders.net.",
+        text: "Order email used at checkout on dayz-hacks.net.",
       },
       {
         icon: "reqShieldAccount",
@@ -505,7 +519,7 @@ const productContent: Record<
     overview: {
       title: "Built around account recovery and appeal workflows",
       paragraphs: [
-        "UGC (Unban & Governance Control) is our ARC Raiders account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
+        "UGC (Unban & Governance Control) is our DayZ account recovery workspace, structured appeal workflows for Steam on Windows PC holds, game ban actions and platform restrictions, not instant unban guarantees.",
         "Build custom dispute paths, track case status and rebuild your presence with smart restriction-management tools. Support walks you through each step via Discord when you need hands-on help.",
       ],
     },
@@ -531,7 +545,7 @@ const productContent: Record<
     overview: {
       title: "Built around a local cosmetic preview workflow",
       paragraphs: [
-        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in ARC Raiders, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
+        "This skin cosmetics / Unlock All utility lets you browse character skins and cosmetics locally in DayZ, searchable catalog, favorites, and skin preset export without modifying live Steam on Windows PC purchases.",
         "Skins display on your client for testing and content creation. Other players see your actual inventory, not preview skins. Available standalone for cosmetic preview without match-assist modules.",
       ],
     },
@@ -552,7 +566,7 @@ const productContent: Record<
     overview: {
       title: 'DMA path for advanced setups',
       paragraphs: [
-        'Cloud DMA targets buyers who already run a two-PC cheat stack for ARC Raiders. It is sold separately from external Lite and Pro loaders on cheatsarcraiders.net.',
+        'Cloud DMA targets buyers who already run a two-PC cheat stack for DayZ. It is sold separately from external Lite and Pro loaders on dayz-hacks.net.',
         'Open a ticket with your hardware list before purchase so support can confirm the path fits your rig.',
       ],
     },
@@ -563,7 +577,7 @@ function buildTierPages(): ProductPage[] {
     const slug = slugFromHref(cheat.href);
     const content = productContent[slug];
     const displayName =
-      cheat.name === "Lite" ? "ARC Raiders Lite" : "ARC Raiders Pro";
+      cheat.name === "Lite" ? "DayZ Lite" : "DayZ Pro";
     return {
       slug,
       kind: "tier",
@@ -626,7 +640,7 @@ export const productPages: ProductPage[] = [
 ];
 export const cheatPages = productPages.filter((p) => p.kind === "tier");
 /** Indexable product detail pages, tiers + utilities. */ export const CATALOG_SLUGS =
-  ["lite", "pro", "unlock-all", "hwid-spoofer", "ugc"] as const;
+  ["lite", "pro", "unlock-all", "hwid-spoofer", "ugc", "cloud-dma"] as const;
 export type CatalogSlug = (typeof CATALOG_SLUGS)[number];
 export const catalogProducts: ProductPage[] = CATALOG_SLUGS.map((slug) => {
   const page = productPages.find((p) => p.slug === slug);
@@ -654,7 +668,7 @@ export const shopCards: ShopCard[] = [
     title: "Lite",
     desc: "Player ESP, map overlay and FOV, see the map without aim assist.",
     href: liteHref,
-    buyUrl: checkoutPath("arcRaiders"),
+    buyUrl: checkoutPath("DayZ"),
     buyLabel: "Get access",
   },
   {
@@ -663,7 +677,7 @@ export const shopCards: ShopCard[] = [
     title: "Pro",
     desc: "Soft aim and profiles on top of every Lite ESP module.",
     href: proHref,
-    buyUrl: checkoutPath("arcRaiders"),
+    buyUrl: checkoutPath("DayZ"),
     buyLabel: "Get access",
     accent: "popular",
   },
@@ -701,8 +715,8 @@ export const shopCards: ShopCard[] = [
     id: "cloud-dma",
     eyebrow: "Hardware bridge",
     title: "Cloud DMA",
-    desc: "Cloud DMA add-on for players who want external hardware routing with ARC Raiders tools.",
-    href: `${productBase}utilities/`,
+    desc: "Cloud DMA add-on for players who want external hardware routing with DayZ tools.",
+    href: `${productBase}cloud-dma/`,
     buyUrl: checkoutPath("cloudDma"),
     buyLabel: "Get Cloud DMA",
     accent: "utility",
@@ -742,6 +756,6 @@ export const productHub = {
   title: t.products.title,
   subtitle: t.products.subtitle,
   description:
-    "Compare ARC Raiders Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
-  buyUrl: checkoutPath("arcRaiders"),
+    "Compare DayZ Lite awareness, Pro aim controls and separate utilities for Windows PC. Confirm current features, availability and terms before checkout.",
+  buyUrl: checkoutPath("DayZ"),
 };

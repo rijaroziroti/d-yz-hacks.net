@@ -18,7 +18,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Should I change recoil and sensitivity together?',
     'No. Change one setting at a time, repeat the same short test, and keep a written baseline. Otherwise you cannot tell which change helped.'
   ),
-  'arc-raiders-esp-ESP': add(
+  'DayZ-esp-ESP': add(
     'Choose the information you actually use',
     'An ESP overlay is easier to read when each element answers a specific question. A box can identify a player, distance can help judge whether a route is close enough to matter, and a team color can prevent confusion with an ally. Start with those basics before enabling names, skeletons, health, and long range markers together. Walk through a crowded scene and notice which labels overlap. If you cannot identify the closest relevant player at a glance, remove fields rather than increasing opacity everywhere. Use consistent colors across maps, and test the display in both bright outdoor areas and darker interiors. A clean visual hierarchy matters more than the maximum number of enabled options.',
     'Understand what the overlay cannot tell you',
@@ -34,7 +34,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'What should a vehicle overlay show first?',
     'Start with a distinct marker and useful distance. Add extra information only when it helps you make a specific movement or team decision.'
   ),
-  'arc-raiders-movement-macros': add(
+  'DayZ-movement-macros': add(
     'Find the source of an inconsistent move',
     'A repeated movement mistake is not always a timing problem. Check whether the keybind is comfortable, whether two actions share a key, and whether the same move works at a stable frame rate. Practise a short sequence without automation first. If the input fails at the same point each time, make one small adjustment and repeat it. If it fails randomly, look for conflicting overlays, focus changes, or a movement condition you have not noticed. Write down the starting position and input order. A useful practice route lets you compare attempts instead of reacting to one lucky run. Avoid copying a macro sequence from a different keyboard, sensitivity, or game build without understanding what each step does.',
     'Use a predictable practice routine',
@@ -50,7 +50,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Does a duplicated icon prove an exploit works?',
     'No. Confirm that the item persists after reconnecting and appears to other players. A client display alone is weak evidence.'
   ),
-  'arc-raiders-cheats-missions-squad': add(
+  'DayZ-cheats-missions-squad': add(
     'Set one job for each teammate',
     'A squad preset works best when people share a small vocabulary. Decide who watches the route, who checks the objective, and who calls a retreat before the round starts. If every player announces every marker, important calls get buried. Keep range and teammate colors consistent so “nearby” means roughly the same thing to everyone. Use short calls that include location and consequence, such as a contested entrance or a safer rotation. Practise with the overlay reduced to its most useful indicators. A cluttered screen can slow the player making the call, and a long explanation can arrive after the team has already moved. Review one confusing moment after a match and adjust the callout system before changing settings.',
     'Build presets for different squad sizes',
@@ -82,7 +82,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Will other players see a locally previewed skin?',
     'Do not assume so. Local previews can differ from server inventory and other players’ views. Confirm the product’s stated scope.'
   ),
-  'arc-raiders-resources-aim': add(
+  'DayZ-resources-aim': add(
     'Prioritize cues that change a decision',
     'A resource marker and a target marker serve different purposes. The first may help plan a route; the second may matter only during a short encounter. If both use the same brightness and size, the screen becomes difficult to scan. Give nearby threats priority, reduce the range of lower priority items, and turn off categories you rarely act on. Decide what you would do when a marker appears before enabling it. If the answer is “nothing,” the information may be noise. Keep a baseline screenshot of a busy scene so you can compare changes to size and color. The best configuration is not the one with the most information; it is the one that helps you choose an action without hiding the world.',
     'Keep aim settings separate from awareness',
@@ -108,13 +108,13 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
   ),
   steam: add(
     'Establish a clean PC baseline',
-    'Before troubleshooting any overlay or loader, launch ARC Raiders through the normal PC launcher and confirm that the game works on its own. Note your Windows version, display mode, graphics driver, and the exact point at which a problem appears. A crash before the main menu points to a different cause than an issue that begins after joining a match. Close optional capture tools temporarily and test again, changing one thing at a time. Use the launcher’s file verification or repair feature if the base game is damaged. Keep a short record of what you tried, including results, so you do not repeat ineffective steps. A stable baseline protects you from blaming a third party tool for an unrelated game or system problem.',
+    'Before troubleshooting any overlay or loader, launch DayZ through the normal PC launcher and confirm that the game works on its own. Note your Windows version, display mode, graphics driver, and the exact point at which a problem appears. A crash before the main menu points to a different cause than an issue that begins after joining a match. Close optional capture tools temporarily and test again, changing one thing at a time. Use the launcher’s file verification or repair feature if the base game is damaged. Keep a short record of what you tried, including results, so you do not repeat ineffective steps. A stable baseline protects you from blaming a third party tool for an unrelated game or system problem.',
     'Compare compatibility claims carefully',
     'A product page may say “Windows PC” while a specific module has additional requirements. Read the current feature list, supported game build, and status notice before assuming that every tier works on your setup today. If the site refers to Steam, confirm that your own game installation uses the supported distribution and version. Do not infer support for a different launcher from a screenshot. When contacting support, include the version, whether the game launches normally without extra software, the error text, and the last successful session. Leave passwords and payment details out of the ticket. After an update, retest the base game first and then the optional tool; this order narrows down the source of a new problem.',
     'What should I test before a loader?',
     'Make sure the unmodified game launches through the supported PC launcher. Record the version and any error before adding other software.'
   ),
-  'buy-arc-raiders-combat-assist-ranked': add(
+  'buy-DayZ-combat-assist-ranked': add(
     'Compare the product with your actual need',
     'A ranked focused listing may advertise several features, but the useful question is which problem you are trying to solve. If the issue is awareness, compare the Lite ESP and radar scope with Pro before paying for extra aim controls. If the issue is input consistency, read the supported aim settings and their limitations rather than relying on a montage. Make a short checklist: current game build, supported Windows version, included modules, license term, delivery method, and support route. Check the status page on the day of purchase. A feature list from last month does not establish compatibility after a patch. Keep a copy of the product description and order confirmation so any delivery question can be answered with specifics.',
     'Set realistic expectations for ranked play',
@@ -122,7 +122,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Is Pro always the best choice for ranked matches?',
     'No. Choose the tier whose current feature list matches your needs, and account for compatibility, cost, and account risk.'
   ),
-  'arc-raiders-anti-cheat-undetected': add(
+  'DayZ-anti-cheat-undetected': add(
     'Interpret a status label correctly',
     '“Online,” “Testing,” and “Updating” describe a product workflow, not an immunity level. Online usually means a current build is offered; it does not mean no account can be flagged. Testing means compatibility is being checked, and Updating means you should wait for a new build or notice. Look for the time of the last status update and the game version it refers to. A label copied into an old screenshot is not a live status check. Read the current notice before each session after a patch. If the game updated while a loader remained installed, do not assume that a previously working configuration is still supported. Ask support for the specific build when the status wording is unclear.',
     'Separate technical risk from account risk',
@@ -130,7 +130,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Does Online mean undetected?',
     'No. It describes present availability. It is not a guarantee against reports, enforcement, or later updates.'
   ),
-  'arc-raiders-combat-assist-silent-magic-bullet': add(
+  'DayZ-combat-assist-silent-magic-bullet': add(
     'Investigate an unusual hit before blaming aim',
     'A shot that seems to bend or miss unexpectedly can result from latency, target movement, an obstructed sightline, recoil, or a replay that does not show the exact live state. Test at a fixed range with a stable connection and use several attempts rather than a single clip. Compare the point of aim before the shot with the visible result, then change one setting if the pattern repeats. Do not assume a menu label explains what a module can do on the current build. If a seller claims every hit will register or that a feature cannot be detected, ask for a precise description and current limitations. Those promises are stronger than a screenshot can support.',
     'Choose controls you can evaluate',
@@ -186,7 +186,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Is head selection always better than chest selection?',
     'No. Target size, weapon range, movement, and current module behavior all matter. Compare both in the same repeatable test.'
   ),
-  'what-are-arc-raiders-cheats': add(
+  'what-are-DayZ-cheats': add(
     'Understand the parts of a typical offer',
     'A cheat listing can bundle several different ideas under one name. An overlay adds information to the screen; an aim module changes how input is assisted; a launcher or loader delivers the current software; and a separate utility may address an account or hardware problem. These parts are not interchangeable. Before buying, identify which component solves the situation you actually face and whether it is included in the chosen tier. Read the current feature list instead of relying on a video title. Ask how access is delivered, what Windows and game versions are supported, and where to report a problem. A useful explanation names both capabilities and limits, so a newcomer can decide without decoding promotional language.',
     'Distinguish support from a safety promise',
@@ -194,7 +194,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'What is the difference between an overlay and a loader?',
     'The overlay displays information in play. The loader delivers or starts the software; its presence alone does not describe which features are included.'
   ),
-  'arc-raiders-patch-day-checklist': add(
+  'DayZ-patch-day-checklist': add(
     'Record what changed before troubleshooting',
     'When a game patch lands, note the game version, the time of the update, and the latest product status notice. If the base game no longer launches, repair or verify it before investigating the optional tool. If the game works alone but the tool fails, stop repeated launches and check whether a new build is available. Save the exact error text and do not rely on a screenshot of an old Online badge. Restarting, reinstalling, and changing drivers together can hide the original cause. Work through one step at a time and write down the result. That short record helps support distinguish a game issue from a compatibility issue after the patch.',
     'Resume only with a clear signal',
@@ -202,7 +202,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'Can I reuse a loader from before the patch?',
     'Do not assume compatibility. Check the current status and official portal release for your game version first.'
   ),
-  'undetected-arc-raiders-cheats': add(
+  'undetected-DayZ-cheats': add(
     'Ask what a safety claim actually measures',
     '“Undetected” can refer to a seller’s latest internal test, a particular build, or simply a marketing label. None of those describes every future update or every account. Ask when the claim was last checked, which game version it covers, and what happens when a patch changes the client. A status page that admits Updating or Testing is more useful than a permanent green graphic. Read the support terms and understand how paused access is handled. A buyer should know whether the product is available now and what to do if the build stops working. The honest answer includes uncertainty because reports, enforcement policies, and anti-cheat updates are outside a seller’s complete control.',
     'Reduce avoidable troubleshooting risk',
@@ -226,7 +226,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'What should I tune first in an aim module?',
     'Verify activation and target selection before strength. Keep a baseline and test each change in the same scenario.'
   ),
-  'arc-raiders-combat-assist-esp-explained': add(
+  'DayZ-combat-assist-esp-explained': add(
     'Keep awareness and aim controls distinct',
     'ESP and aim assistance solve different problems. ESP can show information such as markers or distances; aim controls can change input behavior when activated. A buyer should understand which tier includes each feature and whether the current build supports it. Test an overlay by asking whether it helps you make a decision without obscuring the scene. Test aim settings with a fixed weapon, distance, and activation method. Avoid changing both at the same time because you may not know which component changed the result. Save a baseline preset, read the current product page, and check status after updates. Clear separation makes both setup and support requests easier.',
     'Evaluate settings in ordinary play',
@@ -250,7 +250,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'What if my payment succeeded but no code arrived?',
     'Check the receipt email and spam folder, then contact the official support channel with the order ID and checkout email.'
   ),
-  'arc-raiders-accounts': add(
+  'DayZ-accounts': add(
     'Separate an account decision from a device issue',
     'A new account does not automatically solve a restriction. Read the provider’s message, note when it appeared, and determine whether it applies to one account, the device, or a service login. If the game fails before authentication, troubleshoot the base installation first. If a specific account is restricted, use the provider’s official appeal process and keep the case number. Avoid buying an account from a stranger who cannot prove ownership; recovery, payment history, and platform rules can all create later problems. Do not share passwords or one time codes with anyone offering a quick fix. A clear timeline of notices, accounts, and devices is more useful than repeatedly creating new logins without understanding the cause.',
     'Plan a legitimate recovery path',
@@ -322,7 +322,7 @@ export const EDITORIAL_ADDITIONS: Record<string, Addition> = {
     'What is the most useful check before paying?',
     'Confirm current availability, exact tier features, license terms, and the checkout destination on the day of purchase.'
   ),
-  'are-arc-raiders-cheats-safe': add(
+  'are-DayZ-cheats-safe': add(
     'Define the risks separately',
     'Safety is not a single yes or no question. File source matters for PC security, compatibility matters for whether a build works, and game enforcement matters for the account. An official portal can reduce the chance of downloading an unrelated file, but it cannot promise that a game provider will allow third party tools. An Online status can mean a current build is available, not that every account is protected. Reports and rule enforcement can vary by context. Before buying, decide which of these risks matters most to you and look for evidence specific to that question. A good product page states current requirements, update procedures, and limitations without claiming a future guarantee it cannot prove.',
     'Respond carefully when something changes',

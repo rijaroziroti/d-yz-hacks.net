@@ -7,7 +7,7 @@ export interface SiteAuthor {
 }
 
 export const EDITORIAL_TEAM: SiteAuthor = {
-  name: 'ARC Raiders Cheats Editorial Team',
+  name: 'DayZ Cheats Editorial Team',
   role: 'Product guides, setup information and corrections',
   profilePath: '/about/#editorial-team',
   bio: 'For corrections or questions about a guide, contact support with the page URL and the detail that needs review.',

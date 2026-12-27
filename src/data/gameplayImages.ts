@@ -18,20 +18,20 @@ function fromMedia(asset: MediaAsset): GameplayImage {
   };
 }
 
-/** Product galleries — Supabase arc raiders shots (homepage carousel uses heroMediaLibrary). */
+/** Product galleries — Supabase DayZ shots (homepage carousel uses heroMediaLibrary). */
 export const gameplayImages = {
-  espMapOverlay: fromMedia(blogMediaById('arc-raiders-raid-5')),
-  vehicleEsp: fromMedia(blogMediaById('arc-raiders-raid-4')),
-  combatOverlay: fromMedia(blogMediaById('arc-raiders-raid-2')),
-  aimbotFov: fromMedia(blogMediaById('arc-raiders-raid-6')),
-  airEsp: fromMedia(blogMediaById('arc-raiders-raid-1')),
-  groundEsp: fromMedia(blogMediaById('arc-raiders-raid-3')),
-  mapOverlayIcon: fromMedia(blogMediaById('arc-raiders-raid-7')),
-  hackResults: fromMedia(blogMediaById('arc-raiders-raid-2')),
-  menuVisuals: fromMedia(blogMediaById('arc-raiders-raid-3')),
-  menuWorld: fromMedia(blogMediaById('arc-raiders-raid-5')),
-  menuAimbot: fromMedia(blogMediaById('arc-raiders-raid-6')),
-  menuMisc: fromMedia(blogMediaById('arc-raiders-raid-1')),
+  espMapOverlay: fromMedia(blogMediaById('DayZ-raid-5')),
+  vehicleEsp: fromMedia(blogMediaById('DayZ-raid-4')),
+  combatOverlay: fromMedia(blogMediaById('DayZ-raid-2')),
+  aimbotFov: fromMedia(blogMediaById('DayZ-raid-6')),
+  airEsp: fromMedia(blogMediaById('DayZ-raid-1')),
+  groundEsp: fromMedia(blogMediaById('DayZ-raid-3')),
+  mapOverlayIcon: fromMedia(blogMediaById('DayZ-raid-7')),
+  hackResults: fromMedia(blogMediaById('DayZ-raid-2')),
+  menuVisuals: fromMedia(blogMediaById('DayZ-raid-3')),
+  menuWorld: fromMedia(blogMediaById('DayZ-raid-5')),
+  menuAimbot: fromMedia(blogMediaById('DayZ-raid-6')),
+  menuMisc: fromMedia(blogMediaById('DayZ-raid-1')),
 } as const satisfies Record<string, GameplayImage>;
 
 export type GameplayImageId = keyof typeof gameplayImages;

@@ -1,5 +1,5 @@
 import type { BlogPostFull } from './types';
-import { isArcRaidersGuideSlug } from './arcRaidersGuides';
+import { isDayZGuideSlug } from './DayZGuides';
 
 const BY_TAG: Record<string, string[]> = {
   Features: [
@@ -19,7 +19,7 @@ const BY_TAG: Record<string, string[]> = {
   ],
   Updates: [
     'Patch-week scribbles — read the status line before you treat any screenshot as current.',
-    'ARC Raiders team moves fast; dates in here track when we last re-tested, not when the meme started.',
+    'DayZ team moves fast; dates in here track when we last re-tested, not when the meme started.',
   ],
 };
 
@@ -29,13 +29,13 @@ const BY_SLUG: Record<string, string> = {
   'lite-vs-pro':
     'Old tier comparison kept for redirects — use the feature overview and products hub for what ships today.',
   'patch-day':
-    'The checklist lives on my second monitor every time ARC Raiders team drops a patch.',
+    'The checklist lives on my second monitor every time DayZ team drops a patch.',
   skins:
     'Skin preview is client-only — learned that the awkward way streaming to two viewers.',
   hwid:
     'Spoof flow here matches what support made me do on a ticket, not a YouTube montage.',
   esp: 'ESP distances in the screenshots are what I run on community servers, not max-range clutter.',
-  'are-arc-raiders-cheats-safe':
+  'are-DayZ-cheats-safe':
     'No “safe forever” claim — this is the honest talk we give before checkout, not after a ban.',
 };
 
@@ -46,8 +46,8 @@ function hashSlug(slug: string): number {
 }
 
 export function getBlogContextNote(post: BlogPostFull): string {
-  if (isArcRaidersGuideSlug(post.slug)) {
-    return 'Try the idea in a short ARC Raiders practice session, then keep the setting or habit that helps your actual mode.';
+  if (isDayZGuideSlug(post.slug)) {
+    return 'Try the idea in a short DayZ practice session, then keep the setting or habit that helps your actual mode.';
   }
   if (BY_SLUG[post.slug]) return BY_SLUG[post.slug];
   const pool = BY_TAG[post.tag] ?? BY_TAG.Guides;
@@ -61,7 +61,7 @@ const OUTROS = [
 ];
 
 export function getBlogEditorOutro(post: BlogPostFull): string {
-  if (isArcRaidersGuideSlug(post.slug)) {
+  if (isDayZGuideSlug(post.slug)) {
     return 'Game updates can change settings and animations. Check current compatibility, then test your setup before a competitive session.';
   }
   return OUTROS[hashSlug(post.slug) % OUTROS.length]!;

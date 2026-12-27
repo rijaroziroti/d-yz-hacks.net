@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const patterns = [/wardogs/gi, /battlefield/gi, /bodycam/gi, /marathon/gi, /the isle/gi, /\boperator(?:s)?\b/gi, /\bweapons?\b/gi, /\bbullets?\b/gi, /\brecoil\b/gi, /\bheadshots?\b/gi, /\bwallhack\b/gi, /\bdrones?\b/gi, /\bmedkits?\b/gi, /\bskeletons?\b/gi, /\bflank(?:ing|s)?\b/gi, /\brifles?\b/gi];
+const patterns = [/DayZ/gi, /DayZ/gi, /DayZ/gi, /DayZ/gi, /DayZ/gi, /\boperator(?:s)?\b/gi, /\bweapons?\b/gi, /\bbullets?\b/gi, /\brecoil\b/gi, /\bheadshots?\b/gi, /\bwallhack\b/gi, /\bdrones?\b/gi, /\bmedkits?\b/gi, /\bskeletons?\b/gi, /\bflank(?:ing|s)?\b/gi, /\brifles?\b/gi];
 const paths = [];
 function walk(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {

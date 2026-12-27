@@ -22,49 +22,49 @@ export const STATUS_LABEL: Record<StatusLevel, string> = {
 export const LIVE_STATUS_OVERALL: StatusLevel = 'online';
 
 export const LIVE_STATUS_HEADLINE =
-  'Confirm current ARC Raiders compatibility and availability with support before purchase.';
+  'Confirm current DayZ compatibility and availability with support before purchase.';
 
 export const LIVE_STATUS_PRODUCTS: StatusProductLine[] = [
   {
     id: 'lite',
-    name: 'ARC Raiders Lite',
+    name: 'DayZ Lite',
     status: 'online',
     detail: 'Player ESP, map overlay, FOV',
-    href: '/products/arc-raiders-cheats/lite/',
+    href: '/products/dayz-cheats/lite/',
   },
   {
     id: 'pro',
-    name: 'ARC Raiders Pro',
+    name: 'DayZ Pro',
     status: 'online',
     detail: 'Soft aim + full Lite stack',
-    href: '/products/arc-raiders-cheats/pro/',
+    href: '/products/dayz-cheats/pro/',
   },
   {
     id: 'skin',
     name: 'Skin Changer',
     status: 'online',
     detail: 'Local cosmetic preview',
-    href: '/products/arc-raiders-cheats/unlock-all/',
+    href: '/products/dayz-cheats/unlock-all/',
   },
   {
     id: 'hwid',
     name: 'HWID Spoofer',
     status: 'online',
     detail: 'Spoof workflow + portal guide',
-    href: '/products/arc-raiders-cheats/hwid-spoofer/',
+    href: '/products/dayz-cheats/hwid-spoofer/',
   },
   {
     id: 'ugc',
     name: 'UGC recovery',
     status: 'online',
     detail: 'Appeal workspace tools',
-    href: '/products/arc-raiders-cheats/ugc/',
+    href: '/products/dayz-cheats/ugc/',
   },
   {
     id: 'cloud-dma',
     name: 'Cloud DMA',
     status: 'online',
     detail: 'External routing add-on — see utilities hub',
-    href: '/products/arc-raiders-cheats/utilities/',
+    href: '/products/dayz-cheats/utilities/',
   },
 ];

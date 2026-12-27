@@ -20,7 +20,7 @@ export const rows = blogPosts.filter(post => post.slug !== 'elite').map(post => 
 });
 const code = result.outputFiles[0].text;
 const { rows } = await import(`data:text/javascript;base64,${Buffer.from(code).toString('base64')}`);
-const detailed = new Set(['are-arc-raiders-cheats-safe', 'buy-guide', 'features', 'patch-day']);
+const detailed = new Set(['are-DayZ-cheats-safe', 'buy-guide', 'features', 'patch-day']);
 let failures = 0;
 console.log('slug\twords\treadTime\ttarget\tresult');
 for (const row of rows) {

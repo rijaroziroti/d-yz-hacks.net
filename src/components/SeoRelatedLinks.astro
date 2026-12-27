@@ -18,24 +18,27 @@ const defaultLinks: LinkItem[] = [
   { href: '/status/', label: 'status page before checkout' },
   { href: ROUTES.products, label: 'Open products hub for all tiers' },
   { href: '/blog/buy-guide/', label: 'Cheat subscription worth it?' },
-  { href: '/blog/lite-vs-pro/', label: 'Compare Lite vs Pro tiers' },
-  { href: '/blog/patch-day/', label: 'ARC Raiders patch-day checklist' },
+  { href: '/blog/dayz-map-guide/', label: 'DayZ map and loot locations' },
+  { href: '/blog/dayz-beginner-survival-guide/', label: 'Beginner survival tips' },
+  { href: '/blog/dayz-base-building-guide/', label: 'Base building guide' },
+  { href: '/blog/dayz-survival-guide/', label: 'Food, water and health' },
+  { href: '/blog/patch-day/', label: 'DayZ patch-day checklist' },
   { href: '/blog/external/', label: 'External loader & cloud DMA' },
   { href: '/blog/map-overlay/', label: 'Court awareness and floor spacing' },
   { href: '/blog/recoil/', label: 'aim timing practice guide' },
-  { href: '/products/arc-raiders-cheats/pro/', label: 'Open Pro shooting tier' },
-  { href: '/products/arc-raiders-cheats/unlock-all/', label: 'arc raiders skin changer product page' },
-  { href: '/products/arc-raiders-cheats/utilities/', label: 'HWID UGC unlock utility table' },
+  { href: '/products/dayz-cheats/pro/', label: 'Open Pro shooting tier' },
+  { href: '/products/dayz-cheats/unlock-all/', label: 'DayZ skin changer product page' },
+  { href: '/products/dayz-cheats/utilities/', label: 'HWID UGC unlock utility table' },
   { href: ROUTES.blog, label: 'Read checkout and tier guides' },
   { href: ROUTES.faq, label: 'Open buying FAQ answers' },
   { href: ROUTES.reviews, label: 'See product review scores' },
-  { href: '/about/', label: 'About the ARC Raiders Cheats store' },
+  { href: '/about/', label: 'About the DayZ Cheats store' },
   { href: '/support/', label: 'Open Discord support tickets' },
   { href: '/privacy/', label: 'Read the privacy policy' },
 ];
 
-const { title = 'Shop ARC Raiders cheats & guides', links = defaultLinks } = Astro.props;
-const checkout = checkoutPath('arcRaiders');
+const { title = 'Shop DayZ cheats & guides', links = defaultLinks } = Astro.props;
+const checkout = checkoutPath('DayZ');
 const checkoutAttrs = externalLinkProps(checkout);
 ---
 

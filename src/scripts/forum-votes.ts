@@ -1,4 +1,4 @@
-const storagePrefix = 'arc-raiders-cheats-arc-raiders-cheats-forum-vote:';
+const storagePrefix = 'DayZ-cheats-DayZ-cheats-forum-vote:';
 
 export function initForumVotes(): void {
   document.querySelectorAll<HTMLElement>('[data-forum-card], [data-forum-vote]').forEach((post) => {

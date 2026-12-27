@@ -3,9 +3,9 @@ export interface CheckoutFeatureRow {
   description: string;
 }
 
-export const arcRaidersCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
+export const DayZCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
-    title: 'ARC Raiders aim assist',
+    title: 'DayZ aim assist',
     description:
       'Review soft aim, smoothing, FOV and target-selection options for PC. Confirm the current module list and compatibility before checkout.',
   },
@@ -17,7 +17,7 @@ export const arcRaidersCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
     title: 'Map and awareness options',
     description:
-      'Review map, radar and awareness settings for ARC Raiders matches. Check the current product page for supported objects and filters.',
+      'Review map, radar and awareness settings for DayZ matches. Check the current product page for supported objects and filters.',
   },
   {
     title: 'Map overlay & radar',
@@ -37,12 +37,12 @@ export const arcRaidersCheckoutIncludedFeatures: CheckoutFeatureRow[] = [
   {
     title: 'status page + Discord support',
     description:
-      'Check the ARC Raiders status page after updates and use the support channel for setup or order questions.',
+      'Check the DayZ status page after updates and use the support channel for setup or order questions.',
   },
 ];
 
-export const arcRaidersCheckoutDeliverySteps = [
-  'Confirm current loader status on the ARC Raiders status page.',
+export const DayZCheckoutDeliverySteps = [
+  'Confirm current loader status on the DayZ status page.',
   'Check the selected product requirements and status before use.',
   'Review the partner checkout for the current price, license period, delivery time and refund terms.',
 ];

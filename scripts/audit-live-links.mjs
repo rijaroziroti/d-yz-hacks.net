@@ -27,7 +27,7 @@ for (const route of routes) {
     const raw = match[0].match(new RegExp(`\\b${kind === 'a' ? 'href' : 'src'}="([^"]+)"`, 'i'))?.[1];
     if (!raw || raw.startsWith('#') || raw.startsWith('mailto:') || raw.startsWith('tel:')) continue;
     const url = new URL(raw.replaceAll('&amp;', '&'), base + route);
-    if (url.origin !== base && url.hostname !== 'cheatsarcraiders.net') {
+    if (url.origin !== base && url.hostname !== 'dayz-hacks.net') {
       if (kind === 'a') external.set(url.href, (external.get(url.href) ?? 0) + 1);
       continue;
     }

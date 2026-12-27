@@ -5,6 +5,7 @@ import Icon from './icons/Icon.astro';
 import { Button } from '@/components/starwind/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/starwind/card';
 import { externalLinkProps } from '../utils/externalLink';
+import { getPageH1 } from '../config/pageSeo';
 
 interface Props {
   overview: ProductOverview;
@@ -16,12 +17,13 @@ interface Props {
 
 const { overview, acquisition, buyUrl } = Astro.props;
 const buyLink = externalLinkProps(buyUrl);
+const pageH1 = getPageH1(Astro.url.pathname) ?? overview.title;
 ---
 
 <div class="grid gap-10 lg:grid-cols-2">
   <div class="space-y-4 text-left">
     <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Overview</p>
-    <h1 class="text-3xl font-bold uppercase md:text-4xl">{overview.title}</h1>
+    <h1 class="text-3xl font-bold uppercase md:text-4xl">{pageH1}</h1>
     {overview.paragraphs.map((p) => (
       <p class="text-muted-foreground leading-relaxed">{p}</p>
     ))}

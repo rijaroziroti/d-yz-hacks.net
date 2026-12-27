@@ -153,7 +153,7 @@ export const PRODUCT_MODULE_FEATURE_CARDS: ProductModuleFeatureCard[] = [
       },
       {
         title: 'Alt-Tab Stability',
-        desc: 'Switch between ARC Raiders, Discord, Steam, and the loader cleanly.',
+        desc: 'Switch between DayZ, Discord, Steam, and the loader cleanly.',
       },
       {
         title: 'Clean HUD Setup',

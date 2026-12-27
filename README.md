@@ -1,8 +1,8 @@
-# cheatsarcraiders.net — ARC Raiders Cheats
+# dayz-hacks.net — DayZ Cheats
 
-Storefront for **ARC Raiders** on Windows PC: product information, guides, reviews, and availability updates.
+Storefront for **DayZ** on Windows PC: product information, guides, reviews, and availability updates.
 
-- **Domain:** [cheatsarcraiders.net](https://cheatsarcraiders.net)
+- **Domain:** [dayz-hacks.net](https://dayz-hacks.net)
 - **Local dev:** `npm install` → `npm run dev` → [http://localhost:4321/](http://localhost:4321/)
 - **Production build:** `npm run build` → static output in `dist/`
 - **QA:** `npm run qa:full` (build + SEO/indexing checks)

@@ -55,7 +55,7 @@ const thinBlogDuplicate = Boolean(blogCanonicalTo);
 
 const authorProfile = resolveBlogAuthor(post.author, post.slug);
 
-/** SERP meta from blogPostMeta when defined; on-page H1 stays post.title. */
+/** SERP meta and visible H1 share the curated editorial title when available. */
 const editorialMeta = getBlogPostMeta(post.slug);
 const metaTitle = fitMetaTitle(editorialMeta?.title ?? post.title, '');
 const metaDescription = fitMetaDescription(editorialMeta?.description ?? post.desc, 150);
@@ -75,10 +75,10 @@ function linkify(text: string): string {
       const normalized = normalizeInternalPath(href);
       return `<a href="${normalized}">${label}</a>`;
     })
-    .replace(/(https:\/\/(?:cheatsarcraiders\.net|www\.cheatsarcraiders\.net)[^\s.,;)]*)/g, (_match, url: string) => {
-      const path = url.replace(/^https:\/\/(?:www\.)?cheatsarcraiders\.net/, '');
+    .replace(/(https:\/\/(?:cheatsDayZ\.net|www\.cheatsDayZ\.net)[^\s.,;)]*)/g, (_match, url: string) => {
+      const path = url.replace(/^https:\/\/(?:www\.)?cheatsDayZ\.net/, '');
       const normalized = normalizeInternalPath(path);
-      const href = normalized.startsWith('http') ? normalized : `https://cheatsarcraiders.net${normalized}`;
+      const href = normalized.startsWith('http') ? normalized : `https://dayz-hacks.net${normalized}`;
       return `<a href="${href}">${url}</a>`;
     });
 }
@@ -152,7 +152,7 @@ const jsonLd = [
           <figure class="blog-article__hero">
             <ResponsiveImage
               src={post.image}
-              alt={post.imageAlt ?? `ARC Raiders tactical gameplay image for ${post.title}`}
+              alt={post.imageAlt ?? `DayZ tactical gameplay image for ${post.title}`}
               width={960}
               height={540}
               loading="eager"
@@ -161,7 +161,7 @@ const jsonLd = [
               class="w-full object-cover"
             />
             <figcaption class="sr-only">
-              {post.imageAlt ?? `ARC Raiders cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at cheatsarcraiders.net.`}
+              {post.imageAlt ?? `DayZ cheats gameplay screenshot for ${post.title}. Shop Lite or Pro at dayz-hacks.net.`}
             </figcaption>
           </figure>
 
@@ -176,7 +176,7 @@ const jsonLd = [
           )}
 
           <header class="blog-article__header">
-            <h1 class="blog-article__title">{post.title}</h1>
+            <h1 class="blog-article__title">{(editorialMeta?.title ?? post.title).replace(/\bcheats\b/gi, (word) => word[0] === word[0].toUpperCase() ? 'Hacks' : 'hacks')}</h1>
             <p class="blog-article__lead">{post.desc}</p>
             <p class="blog-article__context">{contextNote}</p>
             <p class="blog-article__byline">
@@ -247,7 +247,7 @@ const jsonLd = [
           <p class="blog-article__outro">{editorOutro}</p>
 
           <nav class="blog-article__actions" aria-label="Continue reading">
-            <Button as="a" href={checkoutPath('arcRaiders')} variant="primary" aria-label={t.ui.checkoutAria}>
+            <Button as="a" href={checkoutPath('DayZ')} variant="primary" aria-label={t.ui.checkoutAria}>
               Finish article checkout
               <Icon name="arrowRight" size={17} />
             </Button>

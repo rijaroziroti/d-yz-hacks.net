@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { loadDotEnv } from './load-env.mjs';
 
 loadDotEnv();
-const target = process.argv[2] ?? 'https://cheatsarcraiders.net/';
+const target = process.argv[2] ?? 'https://dayz-hacks.net/';
 const strategy = process.argv[3] ?? 'mobile';
 const key = process.env.PAGESPEED_API_KEY?.trim();
 

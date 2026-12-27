@@ -2,15 +2,13 @@
  * Thin or supporting blog URLs: noindex + canonical to the primary guide (avoids cannibalization).
  */
 export const BLOG_CANONICAL_ALIASES: Record<string, string> = {
-  elite: '/blog/lite-vs-pro/',
-  'arc-raiders-patch-day-checklist': '/blog/patch-day/',
-  'buy-arc-raiders-combat-assist-ranked': '/blog/buy-guide/',
-  'undetected-arc-raiders-cheats': '/blog/are-arc-raiders-cheats-safe/',
-  'arc-raiders-combat-assist-silent-magic-bullet': '/blog/recoil/',
-  'arc-raiders-resources-aim': '/blog/recoil/',
-  'arc-raiders-esp-ESP': '/blog/esp/',
-  'arc-raiders-anti-cheat-undetected': '/blog/are-arc-raiders-cheats-safe/',
-  dupe: '/blog/free/',
+  elite: '/products/dayz-cheats/',
+  'buy-DayZ-combat-assist-ranked': '/blog/buy-guide/',
+  'undetected-DayZ-cheats': '/status/',
+  'DayZ-combat-assist-silent-magic-bullet': '/blog/recoil/',
+  'DayZ-resources-aim': '/blog/recoil/',
+  'DayZ-esp-ESP': '/blog/esp/',
+  'DayZ-anti-cheat-undetected': '/status/',
   roles: '/blog/bones/',
   vehicles: '/blog/map-overlay/',
   cameras: '/blog/fov/',

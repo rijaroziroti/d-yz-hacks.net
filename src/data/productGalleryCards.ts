@@ -1,5 +1,5 @@
 import { PRODUCT_BASE } from '../config/site';
-import { ARC_RAIDERS_RAID_IMAGE_URLS } from './arcRaidersImageUrls';
+import { DayZ_RAID_IMAGE_URLS } from './DayZImageUrls';
 
 export interface ProductGalleryCard {
   id: string;
@@ -11,13 +11,13 @@ export interface ProductGalleryCard {
   href: string;
 }
 
-/** In-raid gallery cards on the ARC Raiders products hub. */
+/** In-raid gallery cards on the DayZ products hub. */
 export const productGalleryCards: ProductGalleryCard[] = [
   {
-    id: 'arc-raiders-player-esp',
+    id: 'DayZ-player-esp',
     title: 'Player ESP & outlines',
-    image: ARC_RAIDERS_RAID_IMAGE_URLS[0],
-    imageAlt: 'ARC Raiders raid with player boxes, skeletons and distance labels through cover',
+    image: DayZ_RAID_IMAGE_URLS[0],
+    imageAlt: 'DayZ gameplay screenshot 1',
     tag: 'Vision',
     href: `${PRODUCT_BASE}lite/`,
     points: [
@@ -27,10 +27,10 @@ export const productGalleryCards: ProductGalleryCard[] = [
     ],
   },
   {
-    id: 'arc-raiders-loot-esp',
+    id: 'DayZ-loot-esp',
     title: 'Loot & extract markers',
-    image: ARC_RAIDERS_RAID_IMAGE_URLS[1],
-    imageAlt: 'ARC Raiders outdoor raid with loot labels and closed extraction distances',
+    image: DayZ_RAID_IMAGE_URLS[1],
+    imageAlt: 'DayZ gameplay screenshot 2',
     tag: 'Loot',
     href: `${PRODUCT_BASE}lite/`,
     points: [
@@ -40,10 +40,10 @@ export const productGalleryCards: ProductGalleryCard[] = [
     ],
   },
   {
-    id: 'arc-raiders-combat-aim',
+    id: 'DayZ-combat-aim',
     title: 'Combat lock & soft aim',
-    image: ARC_RAIDERS_RAID_IMAGE_URLS[2],
-    imageAlt: 'ARC Raiders close-quarters fight with target box, distance and loot ESP',
+    image: DayZ_RAID_IMAGE_URLS[2],
+    imageAlt: 'DayZ gameplay screenshot 3',
     tag: 'Combat',
     href: `${PRODUCT_BASE}pro/`,
     points: [

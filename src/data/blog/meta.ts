@@ -1,4 +1,5 @@
 import type { BlogBlock, BlogPostFull } from './types';
+import { DAYZ_GAMEPLAY_GUIDES } from './dayzGameplayGuides';
 
 const WORDS_PER_MINUTE = 150;
 
@@ -46,6 +47,10 @@ export function postWordCount(
 export function getEffectiveReadTime(
   post: BlogPostFull | { slug?: string; readTime: string; body?: BlogBlock[]; title?: string; desc?: string; faqs?: { q: string; a: string }[] },
 ): string {
+  const gameplayGuide = post.slug
+    ? DAYZ_GAMEPLAY_GUIDES[post.slug] ?? Object.values(DAYZ_GAMEPLAY_GUIDES).find((guide) => guide.slug === post.slug)
+    : undefined;
+  if (gameplayGuide) return gameplayGuide.readTime;
   const words = postWordCount(post);
   return `${Math.max(1, Math.ceil(words / WORDS_PER_MINUTE))} min read`;
 }

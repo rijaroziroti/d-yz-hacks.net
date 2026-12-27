@@ -1,4 +1,4 @@
-# Agentic SEO Audit — cheatsarcraiders.net
+# Agentic SEO Audit — dayz-hacks.net
 
 Generated: 2026-12-24
 

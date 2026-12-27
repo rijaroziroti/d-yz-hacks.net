@@ -1,6 +1,6 @@
 import { heroMediaLibrary } from './mediaLibrary';
 
-/** Homepage operator — Supabase arc raiders gameplay + skin changer captures. */
+/** Homepage operator — Supabase DayZ gameplay + skin changer captures. */
 export const heroGameplayImages = heroMediaLibrary.map((img) => ({
   src: img.src,
   alt: img.alt,

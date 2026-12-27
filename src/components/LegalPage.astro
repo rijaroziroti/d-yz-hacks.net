@@ -14,6 +14,9 @@ interface Props {
 }
 
 const { title, description, breadcrumbLabel, sections } = Astro.props;
+const headingTitle = title.replace(/\bcheats\b/gi, (word) =>
+  word[0] === word[0].toUpperCase() ? 'Hacks' : 'hacks',
+);
 ---
 
 <article class="py-8 md:py-12">
@@ -27,7 +30,7 @@ const { title, description, breadcrumbLabel, sections } = Astro.props;
     />
     </div>
     <header class="mt-4 space-y-4 text-center">
-      <h1 class="text-3xl font-bold normal-case md:text-4xl">{title}</h1>
+      <h1 class="text-3xl font-bold normal-case md:text-4xl">{headingTitle}</h1>
       <p class="text-lg leading-relaxed text-muted-foreground">{description}</p>
     </header>
 
@@ -43,9 +46,9 @@ const { title, description, breadcrumbLabel, sections } = Astro.props;
     </Prose>
 
     <SeoRelatedLinks
-      title="More ARC Raiders Cheats pages"
+      title="More DayZ Cheats pages"
       links={[
-        { href: '/products/arc-raiders-cheats/', label: 'Browse Lite and Pro catalog' },
+        { href: '/products/dayz-cheats/', label: 'Browse Lite and Pro catalog' },
         { href: '/blog/', label: 'Open buy guides archive' },
         { href: '/faq/', label: 'Read pre-purchase FAQ answers' },
         { href: '/reviews/', label: 'Read buyer feedback' },

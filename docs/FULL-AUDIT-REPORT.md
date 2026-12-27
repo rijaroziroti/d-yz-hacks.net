@@ -6,7 +6,7 @@ Framework: [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skil
 
 ## SEO Health Score: **100/100** (automated subset)
 
-Business type detected: **E-commerce / software utilities** (ARC Raiders cheats SaaS-style catalog).
+Business type detected: **E-commerce / software utilities** (DayZ cheats SaaS-style catalog).
 
 ### Issue register
 

@@ -20,7 +20,7 @@ jobs:
       - name: Full SEO + indexation QA
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-          INDEXNOW_HOST: cheatsarcraiders.net
+          INDEXNOW_HOST: dayz-hacks.net
           FORCE_OW2_FETCH: '0'
         run: npm run qa:full
       - name: Verify IndexNow artifacts (when secret set)

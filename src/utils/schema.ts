@@ -24,11 +24,11 @@ export function websiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'ARC Raiders Cheats',
+    name: 'DayZ Cheats',
     url: `${SITE_ORIGIN}/`,
     inLanguage: 'en-US',
     description:
-      'ARC Raiders PC cheat storefront: raid ESP, extraction intel and soft aim. Check loader status after Embark anti-cheat updates before buying Lite or Pro.',
+      'DayZ PC cheat storefront: raid ESP, extraction intel and soft aim. Check loader status after Bohemia Interactive anti-cheat updates before buying Lite or Pro.',
   };
 }
 
@@ -38,7 +38,7 @@ export function organizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'ARC Raiders Cheats',
+    name: 'DayZ Cheats',
     url: `${SITE_ORIGIN}/`,
     logo: absoluteAssetUrl(SITE_LOGO),
     email: SUPPORT_EMAIL,
@@ -67,7 +67,7 @@ export function collectionPageSchema(input: { name: string; description: string;
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'ARC Raiders Cheats',
+      name: 'DayZ Cheats',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -83,7 +83,7 @@ export function webPageSchema(input: { name: string; description: string; url: s
     inLanguage: 'en-US',
     isPartOf: {
       '@type': 'WebSite',
-      name: 'ARC Raiders Cheats',
+      name: 'DayZ Cheats',
       url: `${SITE_ORIGIN}/`,
     },
   };
@@ -150,11 +150,11 @@ export function discussionForumPostingSchema(input: {
     url: canonicalUrl(input.url),
     author: {
       '@type': 'Organization',
-      name: 'ARC Raiders Cheats',
+      name: 'DayZ Cheats',
     },
     isPartOf: {
       '@type': 'CollectionPage',
-      name: 'ARC Raiders Cheats Community Forum',
+      name: 'DayZ Cheats Community Forum',
       url: canonicalUrl('/forum/'),
     },
   };
@@ -162,12 +162,12 @@ export function discussionForumPostingSchema(input: {
 
 /** Offer landing URL — prefer on-domain product paths for Product rich results. */
 function offerUrl(path: string): string {
-  if (path.startsWith('https://cheatsarcraiders.net/') || path.startsWith('/')) {
+  if (path.startsWith('https://dayz-hacks.net/') || path.startsWith('/')) {
     return path.startsWith('http') ? path : canonicalUrl(path);
   }
   // Never emit off-domain checkout hosts inside Product.offers.url
   if (path.startsWith('http://') || path.startsWith('https://')) {
-    return canonicalUrl('/products/arc-raiders-cheats/');
+    return canonicalUrl('/products/dayz-cheats/');
   }
   return canonicalUrl(path);
 }
@@ -206,7 +206,7 @@ export function productSchema(input: {
     sku: input.sku ?? input.url.replace(/\//g, '-'),
     brand: {
       '@type': 'Brand',
-      name: 'ARC Raiders Cheats',
+      name: 'DayZ Cheats',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     // Only emit Offer when we have a real price — priceless Offers fail Product rich-resadult eligibility.
@@ -220,7 +220,7 @@ export function productSchema(input: {
             availability: 'https://schema.org/InStock',
             seller: {
               '@type': 'Organization',
-              name: 'ARC Raiders Cheats',
+              name: 'DayZ Cheats',
             },
           },
         }
@@ -267,7 +267,7 @@ export function articleSchema(input: {
   /** On-site author profile path (e.g. /about/#editorial-standards). */
   authorProfilePath?: string;
 }) {
-  const authorName = input.authorName?.trim() || 'ARC Raiders Cheats Editorial';
+  const authorName = input.authorName?.trim() || 'DayZ Cheats Editorial';
   const authorProfile = canonicalUrl(input.authorProfilePath ?? '/about/#editorial-standards');
   return {
     '@context': 'https://schema.org',
@@ -285,13 +285,13 @@ export function articleSchema(input: {
       url: authorProfile,
       worksFor: {
         '@type': 'Organization',
-        name: 'ARC Raiders Cheats',
+        name: 'DayZ Cheats',
         url: `${SITE_ORIGIN}/`,
       },
     },
     publisher: {
       '@type': 'Organization',
-      name: 'ARC Raiders Cheats',
+      name: 'DayZ Cheats',
       url: `${SITE_ORIGIN}/`,
       logo: {
         '@type': 'ImageObject',
@@ -334,7 +334,7 @@ export function productReviewsSchema(input: {
     url: canonicalUrl(input.url),
     brand: {
       '@type': 'Brand',
-      name: 'ARC Raiders Cheats',
+      name: 'DayZ Cheats',
     },
     ...(input.image ? { image: absoluteAssetUrl(input.image) } : {}),
     aggregateRating: {

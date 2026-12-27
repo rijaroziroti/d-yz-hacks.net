@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T21:13:21.513Z",
-  "origin": "https://cheatsarcraiders.net",
+  "generatedAt": "2026-12-27T14:20:06.373Z",
+  "origin": "https://dayz-hacks.net",
   "htmlFiles": 82,
   "sitemapPathCount": 56,
-  "indexableCount": 53,
-  "excludedCount": 29,
+  "indexableCount": 55,
+  "excludedCount": 27,
   "checks": [
     {
       "id": "robots",
@@ -106,7 +106,7 @@
       "id": "index",
       "label": "Indexability summary",
       "ok": true,
-      "detail": "53 indexable, 29 excluded/noindex in 82 HTML files"
+      "detail": "55 indexable, 27 excluded/noindex in 82 HTML files"
     }
   ]
 }

@@ -82,8 +82,8 @@ types.includes('WebSite') && types.includes('Organization')
   ? pass('robots-ai', 'robots.txt AI + /go/ rules')
   : fail('robots-ai', 'robots.txt AI + /go/ rules');
 
-llms.includes('cheatsarcraiders.net') &&
-!/(?:cheatslol\.com|cheat-arc raiders\.net|cheats-arc raiders\.net|cheatsarcraiders\.com)\b/.test(llms)
+llms.includes('dayz-hacks.net') &&
+!/(?:cheat-DayZ\.net|cheats-DayZ\.net|cheatsDayZ\.com)\b/.test(llms)
   ? pass('llms', 'llms.txt canonical domain')
   : fail('llms', 'llms.txt canonical domain');
 
@@ -94,7 +94,7 @@ llms.includes('cheatsarcraiders.net') &&
 !home.includes('name="keywords"') ? pass('no-kw', 'No meta keywords') : fail('no-kw', 'Meta keywords present');
 
 // Product sample schema
-const lite = readHtml('products/arc-raiders-cheats/lite/index.html');
+const lite = readHtml('products/DayZ-cheats/lite/index.html');
 jsonLdTypes(lite).some((t) => t === 'Product' || t === 'SoftwareApplication')
   ? pass('schema-product', 'Product schema on Lite page')
   : fail('schema-product', 'Product schema on Lite page', jsonLdTypes(lite).join(', '));
@@ -132,7 +132,7 @@ const fullReport = [
   '',
   `## SEO Health Score: **${healthScore}/100** (automated subset)`,
   '',
-  'Business type detected: **E-commerce / software utilities** (ARC Raiders cheats SaaS-style catalog).',
+  'Business type detected: **E-commerce / software utilities** (DayZ cheats SaaS-style catalog).',
   '',
   '### Issue register',
   '',

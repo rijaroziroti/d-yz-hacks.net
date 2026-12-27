@@ -11,8 +11,8 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'Buy & checkout',
     links: [
       { href: '/blog/buy-guide/', label: 'Subscription worth it?' },
-      { href: '/blog/lite-vs-pro/', label: 'Lite vs Pro' },
-      { href: '/products/arc-raiders-cheats/', label: 'Products hub' },
+      { href: '/blog/dayz-map-guide/', label: 'DayZ map and loot locations' },
+      { href: '/products/dayz-cheats/', label: 'Products hub' },
       { href: '/status/', label: 'Loader status' },
       { href: '/blog/use-codes/', label: 'After checkout setup' },
     ],
@@ -23,20 +23,20 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     links: [
       { href: '/blog/esp/', label: 'map awareness' },
       { href: '/blog/aimbot/', label: 'Shot assistance' },
-      { href: '/blog/arc-raiders-combat-assist-esp-explained/', label: 'Shooting and awareness' },
+      { href: '/blog/DayZ-combat-assist-esp-explained/', label: 'Shooting and awareness' },
       { href: '/blog/map-overlay/', label: 'Reading floor spacing' },
-      { href: '/products/arc-raiders-cheats/lite/', label: 'Buy Lite' },
-      { href: '/products/arc-raiders-cheats/pro/', label: 'Buy Pro' },
+      { href: '/products/dayz-cheats/lite/', label: 'Buy Lite' },
+      { href: '/products/dayz-cheats/pro/', label: 'Buy Pro' },
     ],
   },
   {
-    id: 'safety',
-    title: 'Safety & anti-cheat',
+    id: 'survival',
+    title: 'Survival & world knowledge',
     links: [
-      { href: '/blog/are-arc-raiders-cheats-safe/', label: 'Ban risk before buy' },
-      { href: '/status/', label: 'status page' },
-      { href: '/blog/patch-day/', label: 'Patch day' },
-      { href: '/blog/eac-error/', label: 'anti-cheat errors' },
+      { href: '/blog/dayz-beginner-survival-guide/', label: 'Beginner survival guide' },
+      { href: '/blog/dayz-map-guide/', label: 'Map and loot locations' },
+      { href: '/blog/dayz-base-building-guide/', label: 'Base building guide' },
+      { href: '/blog/dayz-survival-guide/', label: 'Food, water and health' },
     ],
   },
   {
@@ -44,9 +44,9 @@ export const BLOG_HUB_SILOS: BlogHubSilo[] = [
     title: 'HWID & accounts',
     links: [
       { href: '/blog/hwid/', label: 'HWID guide' },
-      { href: '/products/arc-raiders-cheats/hwid-spoofer/', label: 'HWID spoofer' },
-      { href: '/products/arc-raiders-cheats/ugc/', label: 'UGC appeals' },
-      { href: '/blog/arc-raiders-accounts/', label: 'Accounts after ban' },
+      { href: '/products/dayz-cheats/hwid-spoofer/', label: 'HWID spoofer' },
+      { href: '/products/dayz-cheats/ugc/', label: 'UGC appeals' },
+      { href: '/blog/DayZ-accounts/', label: 'Accounts after ban' },
     ],
   },
 ];

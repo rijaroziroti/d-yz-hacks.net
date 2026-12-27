@@ -13,23 +13,23 @@ import { externalLinkProps } from '../../../utils/externalLink';
 import { productHub } from '../../../data/products';
 import { getProductFaqs } from '../../../data/faq';
 import {
-  arcRaidersCheckoutDeliverySteps,
-  arcRaidersCheckoutIncludedFeatures,
-} from '../../../data/arcRaidersCheckoutDetails';
+  DayZCheckoutDeliverySteps,
+  DayZCheckoutIncludedFeatures,
+} from '../../../data/DayZCheckoutDetails';
 import { LIVE_STATUS_OVERALL, STATUS_LABEL } from '../../../config/status';
 import { t } from '../../../i18n';
-import { ARC_RAIDERS_IMAGE_URLS } from '../../../data/arcRaidersImageUrls';
+import { DayZ_IMAGE_URLS } from '../../../data/DayZImageUrls';
 import { SITE_LOGO } from '../../../config/site';
 
 const pagePath = `${productHub.path}details/`;
 const seo = resolvePageSeo(pagePath);
-const pageH1 = getPageH1(pagePath) ?? 'ARC Raiders Cheats Price & Checkout';
+const pageH1 = getPageH1(pagePath) ?? 'DayZ Hacks Price & Checkout';
 const pageH2 = getPageH2(pagePath) ?? 'Features, status & delivery';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Product details', path: pagePath },
 ];
-const buyUrl = checkoutPath('arcRaiders');
+const buyUrl = checkoutPath('DayZ');
 const buyLink = externalLinkProps(buyUrl);
 const faqs = getProductFaqs('pro', 'tier');
 const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
@@ -54,8 +54,8 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             <span class="product-details-checkout__badge product-details-checkout__badge--accent">
               Check status
             </span>
-            <span class="product-details-checkout__badge">ARC Raiders · Windows PC</span>
-            <span class="product-details-checkout__badge">cheatsarcraiders.net</span>
+            <span class="product-details-checkout__badge">DayZ · Windows PC</span>
+            <span class="product-details-checkout__badge">dayz-hacks.net</span>
           </div>
 
           <h1 class="text-3xl font-bold tracking-tight md:text-4xl">{pageH1}</h1>
@@ -68,7 +68,7 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             <h2 id="included-features-title">Included features</h2>
             <ul class="product-details-checkout__features">
               {
-                arcRaidersCheckoutIncludedFeatures.map((row) => (
+                DayZCheckoutIncludedFeatures.map((row) => (
                   <li class="product-details-checkout__feature">
                     <span class="product-details-checkout__check" aria-hidden="true">
                       <Icon name="check" size={14} />
@@ -83,10 +83,10 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             </ul>
           </section>
 
-          <section class="product-details-checkout__section" aria-labelledby="arc-raiders-status-title">
-            <h2 id="arc-raiders-status-title">ARC Raiders patches &amp; loader status</h2>
+          <section class="product-details-checkout__section" aria-labelledby="DayZ-status-title">
+            <h2 id="DayZ-status-title">DayZ patches &amp; loader status</h2>
             <p>
-              ARC Raiders team ships hotfixes often—offsets move and stale loaders get flagged. We mirror that rhythm on
+              DayZ team ships hotfixes often—offsets move and stale loaders get flagged. We mirror that rhythm on
               the status page: when the banner says Updating or Offline, do not inject. Renew or launch only when Lite or
               Pro shows Online and Discord #status confirms a compatible build, so you are not paying for a dead loader after
               a patch.
@@ -101,17 +101,17 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
           <section class="product-details-checkout__section" aria-labelledby="checkout-delivery-title">
             <h2 id="checkout-delivery-title">Checkout and delivery</h2>
             <ol class="product-details-checkout__steps">
-              {arcRaidersCheckoutDeliverySteps.map((step) => (
+              {DayZCheckoutDeliverySteps.map((step) => (
                 <li>{step}</li>
               ))}
             </ol>
             <p>
               Player ESP, Aim assist, Map Overlay, and Radar share the same Lite/Pro checkout. HWID Spoofer, UGC, Skin
-              Changer, and Cloud DMA are listed on the same ARC Raiders checkout, with details on the{' '}
+              Changer, and Cloud DMA are listed on the same DayZ checkout, with details on the{' '}
               <a href={productHub.path} class="text-primary hover:underline">products hub</a>.
             </p>
             <p>
-              Comparing ARC Raiders cheats price or a one-day, seven-day, or thirty-day key? Confirm the actual price,
+              Comparing DayZ cheats price or a one-day, seven-day, or thirty-day key? Confirm the actual price,
               license period, delivery time, and refund terms at the partner checkout before paying. This page does
               not promise a specific plan length or price.
             </p>
@@ -127,8 +127,8 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
             <div class="product-details-checkout__card">
               <img
                 class="product-details-checkout__card-img"
-                src={ARC_RAIDERS_IMAGE_URLS[3]}
-                alt="ARC Raiders mission with ESP overlay on PC"
+                src={DayZ_IMAGE_URLS[3]}
+                alt="DayZ gameplay screenshot"
                 width={640}
                 height={400}
                 loading="eager"
@@ -147,7 +147,7 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
                     aria-hidden="true"
                   />
                   <div>
-                    <p class="product-details-checkout__card-title">ARC Raiders Cheats</p>
+                    <p class="product-details-checkout__card-title">DayZ Cheats</p>
                     <p class="product-details-checkout__card-meta">
                       Lite &amp; Pro · Status {statusLabel}
                     </p>
@@ -160,7 +160,7 @@ const statusLabel = STATUS_LABEL[LIVE_STATUS_OVERALL];
                   class="product-details-checkout__buy"
                   {...buyLink}
                 >
-                  Buy ARC Raiders Cheats
+                  Buy DayZ Cheats
                   <Icon name="arrowRight" size={17} />
                 </Button>
                 <p class="product-details-checkout__card-foot">

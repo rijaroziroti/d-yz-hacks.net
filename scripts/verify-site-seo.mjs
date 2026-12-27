@@ -9,7 +9,7 @@ import { PATH_REDIRECTS } from '../src/config/path-redirects.mjs';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'dist');
-const ORIGIN = 'https://cheatsarcraiders.net';
+const ORIGIN = 'https://dayz-hacks.net';
 const failures = [];
 const passes = [];
 
@@ -77,7 +77,8 @@ for (const file of htmlFiles) {
     html.match(/href=["']([^"']+)["'][^>]+hreflang=["']en["']/i) || [])[1];
   const hreflangXd = (html.match(/hreflang=["']x-default["'][^>]+href=["']([^"']+)["']/i) ||
     html.match(/href=["']([^"']+)["'][^>]+hreflang=["']x-default["']/i) || [])[1];
-  // English-only pages do not need hreflang. If alternates are added, they must be valid.
+  // English-only pages use en + x-default self-references to the canonical URL.
+  if (!hreflangEn || !hreflangXd) fail('hreflang', `${rel} missing en or x-default alternate`);
   if (hreflangEn && hreflangEn !== canonical) fail('hreflang', `${rel} en ≠ canonical`);
   if (hreflangXd && hreflangXd !== canonical) fail('hreflang', `${rel} x-default ≠ canonical`);
 
@@ -95,16 +96,19 @@ for (const name of ['robots.txt', 'llms.txt', 'sitemap-index.xml']) {
 }
 
 const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-if (!/Sitemap:\s*https:\/\/cheatsarcraiders\.net\/sitemap-index\.xml/i.test(robots)) {
-  fail('robots.txt', 'Sitemap line wrong (expect https://cheatsarcraiders.net/sitemap-index.xml)');
-} else ok('robots.txt Sitemap URL (cheatsarcraiders.net)');
+if (!/Sitemap:\s*https:\/\/dayz-hacks\.net\/sitemap-index\.xml/i.test(robots)) {
+  fail('robots.txt', 'Sitemap line wrong (expect https://dayz-hacks.net/sitemap-index.xml)');
+} else ok('robots.txt Sitemap URL (dayz-hacks.net)');
 
 const llms = fs.readFileSync(path.join(dist, 'llms.txt'), 'utf8');
-if (!/https:\/\/cheatsarcraiders\.net\//.test(llms) || /https:\/\/(?:cheat-arc raiders\.net|cheats-arc raiders\.net|cheatslol\.com|cheatsarcraiders\.(?:com))\//.test(llms)) {
-  fail('llms.txt', 'must use cheatsarcraiders.net only (no other cheat domains)');
-} else if (/\/products\/arc-raiders-cheats\/elite\//.test(llms)) {
+if (!/https:\/\/dayz-hacks\.net\//.test(llms) || /https:\/\/(?:cheat-DayZ\.net|cheats-DayZ\.net|cheatsDayZ\.(?:net|com))\//.test(llms)) {
+  fail('llms.txt', 'must use dayz-hacks.net only (no other cheat domains)');
+} else if (/\/products\/DayZ-cheats\/elite\//.test(llms)) {
   fail('llms.txt', 'dead elite product links');
 } else ok('llms.txt on-domain URLs');
+if (/\/blog\/(?:lite-vs-pro|free|are-DayZ-cheats-safe|DayZ-patch-day-checklist)\//.test(llms)) {
+  fail('llms.txt', 'retired blog route references');
+}
 
 // Internal links
 const broken = new Map();

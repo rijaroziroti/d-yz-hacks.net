@@ -31,8 +31,8 @@ function link(text: string, href: string): string {
 }
 /** Plain tier names, avoid repeating the same anchor text across many FAQ answers. */ const lite = "Lite";
 const pro = "Pro";
-const productsHub = link("ARC Raiders cheat products hub", ROUTES.products);
-const productsHubAlt = link("main arc raiders products catalog", ROUTES.products);
+const productsHub = link("DayZ cheat products hub", ROUTES.products);
+const productsHubAlt = link("main DayZ products catalog", ROUTES.products);
 const productsHubGuides = link(
   "tier pages on the products hub",
   ROUTES.products,
@@ -45,25 +45,25 @@ const hwidAlt = link(
 const ugc = link("UGC appeal workspace", productPath("ugc"));
 const ugcAlt = link("UGC ban-appeal tool page", productPath("ugc"));
 const ugcInit = link("UGC recovery options", productPath("ugc"));
-const skin = link("arc raiders skin changer", "/go/skin-changer/");
+const skin = link("DayZ skin changer", "/go/skin-changer/");
 const skinAlt = link("Pro tier (combat modules)", productPath("pro"));
 const faqPage = link("pre-purchase FAQ hub", ROUTES.faq);
 const faqPageAlt = link("complete buying FAQ index", ROUTES.faq);
-const blog = link("arc raiders buy guides archive", ROUTES.blog);
+const blog = link("DayZ buy guides archive", ROUTES.blog);
 const litePage = link("Lite ESP and map overlay tier page", ROUTES.productsLite);
 const proPage = link("Pro combat assist tier page", ROUTES.productsPro);
 const guideFeatures = link(
-  "ARC Raiders cheats features guide",
+  "DayZ cheats features guide",
   blogPostPath("features"),
 );
-const guideLiteVsPro = link("Lite vs Pro guide", blogPostPath("lite-vs-pro"));
+const guideLiteVsPro = link("current DayZ product options", ROUTES.products);
 const guideEsp = link("ESP and map overlay setup guide", blogPostPath("esp"));
 const guidePatch = link(
-  "ARC Raiders patch day checklist",
+  "DayZ patch day checklist",
   blogPostPath("patch-day"),
 );
 const guideBuy = link(
-  "is a ARC Raiders cheat subscription worth it",
+  "is a DayZ cheat subscription worth it",
   blogPostPath("buy-guide"),
 );
 const guideExternal = link("external cheat guide", blogPostPath("external"));
@@ -89,9 +89,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "status",
     topic: "setup",
     icon: "faqStatus",
-    q: "Where do I check if ARC Raiders cheats are online?",
+    q: "Where do I check if DayZ cheats are online?",
     a: a(
-      "The status line is on cheatsarcraiders.net and in the Discord #status channel. Always check it after a arc raiders update, a major patch, or a anti-cheat update.",
+      "The status line is on dayz-hacks.net and in the Discord #status channel. Always check it after a DayZ update, a major patch, or a anti-cheat update.",
     ),
   },
   {
@@ -100,16 +100,16 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqAfterBuy",
     q: "What happens after I buy?",
     a: a(
-      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching arc raiders, and start the loader before the game so anti-cheat sees a clean launch order.",
+      "Your portal unlocks the loader, setup guide and config library via our checkout. Follow the guide before launching DayZ, and start the loader before the game so anti-cheat sees a clean launch order.",
     ),
   },
   {
     id: "ban-risk",
     topic: "safety",
     icon: "faqBanRisk",
-    q: "Can I get banned using ARC Raiders cheats?",
+    q: "Can I get banned using DayZ cheats?",
     a: a(
-      "Yes, any third-party software carries risk. anti-cheat, server-side checks and admin reports all evolve, and arc raiders bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
+      "Yes, any third-party software carries risk. anti-cheat, server-side checks and admin reports all evolve, and DayZ bans can follow your Windows PC account and hardware. Read the current status and accept the risk before use.",
     ),
   },
   {
@@ -118,7 +118,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqPlatforms",
     q: "Which platforms are supported?",
     a: a(
-      "arc raiders on Windows PC for PC, Windows 10/11 64-bit only. arc raiders console editions, macOS and Linux are not supported.",
+      "DayZ on Windows PC for PC, Windows 10/11 64-bit only. DayZ console editions, macOS and Linux are not supported.",
     ),
   },
   {
@@ -135,13 +135,13 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "products",
     icon: "faqProductsPage",
     q: "Where are products and utilities listed?",
-    a: `${productsHub} lists ${link("ARC Raiders Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
+    a: `${productsHub} lists ${link("DayZ Cheats in the catalog", productPath("pro"))}, ${link("HWID Spoofer in the catalog", productPath("hwid-spoofer"))}, and ${link("UGC in the catalog", productPath("ugc"))} with feature lists and checkout via our partner.`,
   },
   {
     id: "what-is-esp",
     topic: "esp",
     icon: "faqWhatIsEsp",
-    q: "What is arc raiders ESP and what does it show?",
+    q: "What is DayZ ESP and what does it show?",
     a: `Player ESP draws boxes, names, stamina, distance and role outlines through walls and cover. It also marks opponents, objectives, cover angles, ziplines, bots and enemies, and off-angle lurkers. ${lite} covers the full awareness overlay. ${pro} and ${pro} add aim assist on top. Setup details are in the ${guideEsp}. Browse the ${litePage} for module lists.`,
     scopes: ["lite", "pro"],
   },
@@ -180,7 +180,7 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "no-aim timing",
     topic: "scripts",
     icon: "faqWhichTierScripts",
-    q: "How does aim timing assist work in arc raiders?",
+    q: "How does aim timing assist work in DayZ?",
     a: `Availability and behavior depend on the current Pro build. Ask support whether shot-timing controls are included, then test one setting at a time in a low-pressure session. No setting removes account risk.`,
     scopes: ["pro"],
   },
@@ -210,9 +210,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "undetected",
     topic: "safety",
     icon: "faqUndetected",
-    q: "Are ARC Raiders cheats guaranteed?",
+    q: "Are DayZ cheats guaranteed?",
     a: a(
-      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each ARC Raiders update and understand the account risk before use.",
+      "No. A compatibility or availability label is not a detection guarantee. Ask support for the latest verification after each DayZ update and understand the account risk before use.",
     ),
   },
   {
@@ -237,7 +237,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "safety",
     icon: "faqHwidWhen",
     q: "Do I need a new account and a spoofer after an game ban?",
-    a: `Usually both: a new Windows PC account with arc raiders, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
+    a: `Usually both: a new Windows PC account with DayZ, plus ${hwidAlt} if the ban is tied to your hardware. Read the ${guideHwid} before buying anything, and never reuse the banned account on your main PC.`,
   },
   {
     id: "ugc-what",
@@ -259,15 +259,15 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "external-loader",
     topic: "products",
     icon: "faqExternalLoader",
-    q: "Is the loader injected into the arc raiders install?",
-    a: `ARC Raiders Cheats runs external with cloud config sync, no files are written into the arc raiders install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
+    q: "Is the loader injected into the DayZ install?",
+    a: `DayZ Cheats runs external with cloud config sync, no files are written into the DayZ install directory. anti-cheat risk still applies. See the ${guideExternal} and ${productsHubAlt}.`,
   },
   {
     id: "blog-vs-cheats",
     topic: "blog",
     icon: "faqBlogVsCheats",
-    q: "Are practice-mode commands the same as ARC Raiders cheats?",
-    a: `No. Built-in practice/admin commands only work where you have host rights. Paid ARC Raiders cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
+    q: "Are practice-mode commands the same as DayZ cheats?",
+    a: `No. Built-in practice/admin commands only work where you have host rights. Paid DayZ cheats are separate products for live matches and team fights, see the ${proPage} and the ${guideAdmin}.`,
   },
   {
     id: "blog-setup",
@@ -303,9 +303,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "anti-cheat-update",
     topic: "safety",
     icon: "faqEacUpdate",
-    q: "What should I do after a anti-cheat or arc raiders update?",
+    q: "What should I do after a anti-cheat or DayZ update?",
     a: a(
-      "Pause third-party software and ask support to confirm compatibility with the new ARC Raiders version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
+      "Pause third-party software and ask support to confirm compatibility with the new DayZ version. Check the patch-day checklist and do not treat a label alone as a safety guarantee.",
     ),
   },
   {
@@ -313,7 +313,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "setup",
     icon: "faqEacUpdate",
     q: "anti-cheat says it failed to initialize, is that a ban?",
-    a: `Not necessarily. Verify ARC Raiders files through Steam and follow official Easy Anti-Cheat troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
+    a: `Not necessarily. Verify DayZ files through Steam and follow official BattlEye troubleshooting. Keep the exact error message for support. See ${guideEacInit}; account restrictions are a separate issue covered by ${ugcInit}.`,
   },
   {
     id: "discord-help",
@@ -321,7 +321,7 @@ export const siteFaqs: SiteFaqItem[] = [
     icon: "faqDiscordHelp",
     q: "How do I get install help?",
     a: a(
-      "Open Discord after purchase with your order email, Windows version and arc raiders client build. Staff walk through loader setup live.",
+      "Open Discord after purchase with your order email, Windows version and DayZ client build. Staff walk through loader setup live.",
     ),
   },
   {
@@ -329,7 +329,7 @@ export const siteFaqs: SiteFaqItem[] = [
     topic: "plans",
     icon: "faqServerModes",
     q: "Do tiers work on matches, official servers and community servers?",
-    a: `Mode compatibility can change. Ask support which ARC Raiders modes and features are currently tested for ${lite} and ${pro} before buying.`,
+    a: `Mode compatibility can change. Ask support which DayZ modes and features are currently tested for ${lite} and ${pro} before buying.`,
   },
   {
     id: "zoom-hack",
@@ -359,9 +359,9 @@ export const siteFaqs: SiteFaqItem[] = [
     id: "private-cheats",
     topic: "safety",
     icon: "faqPrivateCheats",
-    q: "What are private ARC Raiders cheats?",
+    q: "What are private DayZ cheats?",
     a: a(
-      "Private means per-user keys and maintained builds, not public zip packs. ARC Raiders Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
+      "Private means per-user keys and maintained builds, not public zip packs. DayZ Cheats ships portal delivery for ESP, aim assist and map overlay tiers.",
     ),
   },
   {
@@ -389,10 +389,10 @@ export function getAllFaqs(): SiteFaqItem[] {
 }
 /** Shared FAQ block copy + filters (home, /faq/, products, blog). */ export const SITE_FAQ_SECTION_COPY =
   {
-    eyebrow: "arc raiders topics",
-    title: "Browse ARC Raiders cheat answers by category",
+    eyebrow: "DayZ topics",
+    title: "Browse DayZ cheat answers by category",
     subtitle:
-      "Filter arc raiders plans, ESP, combat assist, products, setup and buy-guide answers.",
+      "Filter DayZ plans, ESP, combat assist, products, setup and buy-guide answers.",
   } as const;
 export const SITE_FAQ_FILTER_TOPICS: FaqTopic[] = [
   "all",
@@ -453,7 +453,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStart",
       q: "Should I use practice-mode commands in live Community servers or Competitive?",
       a: a(
-        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate ARC Raiders cheats from cheatsarcraiders.net tiers, and carries ban risk.",
+        "No. community servers-mode and offline trainer tools only work when you host community servers offline. Live Competitive, matches and team fights need separate DayZ cheats from dayz-hacks.net tiers, and carries ban risk.",
       ),
     },
     {
@@ -469,7 +469,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       icon: "faqBlogGuideStatus",
       q: "Is this guide still valid after a patch?",
       a: a(
-        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each arc raiders update or major patch.",
+        "Check the article date and the status line. Patch-day articles note when modules change, Discord #status has the latest build notes after each DayZ update or major patch.",
       ),
     },
   ],
@@ -507,7 +507,7 @@ const blogTopicFaqs: Record<string, SiteFaqItem[]> = {
       id: "blog-updates-anti-cheat",
       topic: "blog",
       icon: "faqBlogSecVac",
-      q: "How fast do builds update after a ARC Raiders patch?",
+      q: "How fast do builds update after a DayZ patch?",
       a: `Update timing varies. Ask support for the latest compatibility check before launching a third-party tool, and see ${guidePatch}.`,
     },
   ],
@@ -557,7 +557,7 @@ const defaultBlogFaqs: SiteFaqItem[] = [
     icon: "faqBlogDefault3",
     q: "Will settings in this article work next patch?",
     a: a(
-      "Check status after arc raiders update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
+      "Check status after DayZ update. Portal presets update with patch notes, reload configs instead of copying old sliders.",
     ),
   },
 ];
@@ -784,7 +784,7 @@ const blogHubPageFaqs: SiteFaqItem[] = [
     icon: "faqBlogGuideStart",
     q: "Where should I start on the guides page?",
     a: a(
-      "Read What Are ARC Raiders Cheats and the Lite vs Pro guide first—they explain tiers and risk in plain language. Then open ESP, patch-day, or settings articles based on whether you care about vision, updates, or controls.",
+      "Read What Are DayZ Cheats and the Lite vs Pro guide first—they explain tiers and risk in plain language. Then open ESP, patch-day, or settings articles based on whether you care about vision, updates, or controls.",
     ),
   },
   {
@@ -841,7 +841,7 @@ const supportHubPageFaqs: SiteFaqItem[] = [
     icon: "faqExternalLoader",
     q: "The game or loader will not start—what should I send support?",
     a: a(
-      "Copy the full error message, verify ARC Raiders files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
+      "Copy the full error message, verify DayZ files in Steam, note your last game update, and list any security tools running. Support needs that detail to point you to the right step instead of guessing.",
     ),
   },
   {
@@ -883,7 +883,7 @@ const reviewsHubPageFaqs: SiteFaqItem[] = [
     icon: "faqComparePlans",
     q: "How do I find reviews for Lite or Pro only?",
     a: a(
-      "Use the product filters above the review grid. Choose ARC Raiders cheats for general tier feedback, or filter by HWID Spoofer and UGC when you care about utilities. Star filters narrow by rating.",
+      "Use the product filters above the review grid. Choose DayZ cheats for general tier feedback, or filter by HWID Spoofer and UGC when you care about utilities. Star filters narrow by rating.",
     ),
   },
   {

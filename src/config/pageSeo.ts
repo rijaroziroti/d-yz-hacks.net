@@ -10,126 +10,112 @@ export const META_DESC_MAX = 150;
 
 export const PAGE_SEO: Record<string, PageSeoEntry> = {
   '/': {
-    title: 'ARC Raiders Cheats & Hacks for PC | ESP & Status',
-    description:
-      'Get ARC Raiders cheats on PC—raid ESP, loot intel & soft aim. Check live loader status after Denuvo patches, then buy Lite or Pro when Online.',
-    h1: 'ARC Raiders Cheats',
+    title: 'DayZ Hacks for PC | ESP and Loader Status',
+    description: 'Compare DayZ PC hacks, ESP and aim tools. Review current loader status, product features and setup details before choosing a plan.',
+    h1: 'DayZ Hacks for PC',
     h2: 'ESP, Loot Intel & Aim Assist',
   },
-  '/products/arc-raiders-cheats/': {
-    title: 'Buy Cheats for ARC Raiders | ESP, Pro & Utilities',
-    description:
-      'Shop ARC Raiders cheats on Windows—compare Lite ESP, Pro aim assist and utilities. Confirm undetected status and delivery before checkout today.',
-    h1: 'Buy ARC Raiders Cheats',
+  '/products/dayz-cheats/': {
+    title: 'DayZ Hacks and ESP | Plans, Aim Tools and Utilities',
+    description: 'Compare DayZ hacks, ESP plans, aim tools and utilities for PC. Review current features, availability and delivery before checkout.',
+    h1: 'Buy DayZ Hacks for PC',
     h2: 'ESP, Aim Features & Utilities',
   },
-  '/products/arc-raiders-cheats/lite/': {
-    title: 'Buy Undetected ARC Raiders ESP | Lite Tier',
-    description:
-      'Buy undetected ARC Raiders ESP on Lite—player boxes, loot containers & 2D radar for raids. Check Online status before your first extraction run.',
-    h1: 'ARC Raiders ESP Cheats for PC',
+  '/products/dayz-cheats/lite/': {
+    title: 'DayZ ESP Tools | Lite Plan Features and Setup',
+    description: 'Explore the DayZ Lite ESP plan, player markers and radar options. Check current compatibility and status before choosing a license.',
+    h1: 'DayZ ESP Tools for PC',
   },
-  '/products/arc-raiders-cheats/pro/': {
-    title: 'ARC Raiders Pro Cheats | Aim Assist & ESP',
-    description:
-      'ARC Raiders Pro adds aim assist, triggerbot options and ESP on PC. Review modules, Windows setup and loader status before you upgrade from Lite.',
-    h1: 'ARC Raiders Pro Cheats: Aim Assist & ESP',
+  '/products/dayz-cheats/pro/': {
+    title: 'DayZ Aim Assist and ESP | Pro Plan for PC',
+    description: 'Review DayZ Pro aim features, ESP options and setup details. Compare the current module list and loader status before upgrading.',
+    h1: 'DayZ Pro Hacks: Aim Assist & ESP',
   },
-  '/products/arc-raiders-cheats/unlock-all/': {
-    title: 'ARC Raiders Skin Changer | Local Preview Tool',
-    description:
-      'Preview ARC Raiders skins on your PC—learn what capture tools show vs real inventory. Read limits and stream caveats before buying the skin changer.',
-    h1: 'ARC Raiders Skin Changer',
+  '/products/dayz-cheats/unlock-all/': {
+    title: 'DayZ Skin Changer | Cosmetic Preview Tool',
+    description: 'See how the DayZ skin preview tool works, what appears only on your PC and what streams can capture before choosing this add-on.',
+    h1: 'DayZ Skin Changer and Cosmetic Preview',
   },
-  '/products/arc-raiders-cheats/hwid-spoofer/': {
-    title: 'ARC Raiders HWID Spoofer | Denuvo Hardware Ban',
-    description:
-      'ARC Raiders HWID spoofer for Denuvo hardware locks—session workflow, BIOS virtualization & loader order. Separate from account-only ban recovery.',
-    h1: 'ARC Raiders HWID Spoofer for Hardware Bans',
+  '/products/dayz-cheats/hwid-spoofer/': {
+    title: 'DayZ HWID Spoofer | Hardware Ban Recovery Tool',
+    description: 'Review the DayZ HWID spoofer workflow, compatibility notes and setup steps. Learn how hardware restrictions differ from account bans.',
+    h1: 'DayZ HWID Spoofer for Hardware Bans',
   },
-  '/products/arc-raiders-cheats/ugc/': {
-    title: 'ARC Raiders Ban Appeal Tools | UGC Recovery',
-    description:
-      'Draft ARC Raiders ban appeals with timelines, screenshots & notes. UGC recovery tools organize evidence—they do not promise a platform unban.',
-    h1: 'ARC Raiders Ban Appeal & Account Recovery',
+  '/products/dayz-cheats/ugc/': {
+    title: 'DayZ Ban Appeal Help | UGC Account Recovery',
+    description: 'Organize a DayZ ban appeal with timelines, screenshots and notes. See what UGC recovery tools can document and what they cannot promise.',
+    h1: 'DayZ Ban Appeal and Account Recovery',
   },
-  '/products/arc-raiders-cheats/utilities/': {
-    title: 'ARC Raiders Utilities | Spoofer, UGC & DMA',
-    description:
-      'Compare ARC Raiders HWID spoofer, UGC appeal kits and Cloud DMA options. Match hardware vs account recovery, then verify status before checkout.',
-    h1: 'ARC Raiders Cheat Utilities: Spoofer & Recovery',
+  '/products/dayz-cheats/cloud-dma/': {
+    title: 'DayZ Cloud DMA Details | Setup and Compatibility',
+    description: 'Review DayZ Cloud DMA requirements, two-PC setup and compatibility notes. Confirm current availability with support before checkout.',
+    h1: 'DayZ Cloud DMA Details',
   },
-  '/products/arc-raiders-cheats/details/': {
-    title: 'ARC Raiders Cheats Pricing | Plans & Delivery',
-    description:
-      'See ARC Raiders cheat pricing, Lite vs Pro plans & portal delivery. Compare modules and check loader status the same day you intend to purchase.',
-    h1: 'ARC Raiders Cheats Pricing & Checkout',
+  '/products/dayz-cheats/utilities/': {
+    title: 'DayZ Cheat Utilities | Spoofer, UGC and DMA',
+    description: 'Compare DayZ HWID, appeal and DMA utilities. Review intended use, compatibility and current availability before selecting an option.',
+    h1: 'DayZ Cheat Utilities: Spoofer and Recovery',
+  },
+  '/products/dayz-cheats/details/': {
+    title: 'DayZ Cheat Plans | Pricing, Features and Delivery',
+    description: 'Compare DayZ plan features, license terms and portal delivery. Check product status and current pricing before you place an order.',
+    h1: 'DayZ Cheat Pricing, Plans and Checkout',
     h2: 'Modules included & secure delivery',
   },
   '/blog/': {
-    title: 'ARC Raiders Cheat Guides | ESP, Aimbot & Setup',
-    description:
-      'Expert ARC Raiders guides—world ESP, triggerbot tuning, loot filters, HWID recovery & patch-day checks for Windows PC. Deep docs, one topic each.',
-    h1: 'ARC Raiders Guides',
+    title: 'DayZ Hacks Guides | ESP, Setup and PC Tips',
+    description: 'Browse DayZ hacks and PC guides on ESP, setup, product features, account risk and updates. Find practical answers by topic before choosing a tool.',
+    h1: 'DayZ hacks Guides',
     h2: 'ESP, aim features & patch-day setup',
   },
   '/forum/': {
-    title: 'ARC Raiders Forum | ESP, Aim & Loader Help',
-    description:
-      'Ask buyers about ARC Raiders ESP layouts, aim modules, post-patch pauses & spoofer setup. Forum threads link to official guides and live status.',
-    h1: 'ARC Raiders Forum',
+    title: 'DayZ Forum | Setup, ESP and Product Questions',
+    description: 'Read community discussions about DayZ setup, ESP options, product status and support. Search threads or compare answers with current guides.',
+    h1: 'DayZ Forum: Setup, ESP and Product Help',
     h2: 'Gameplay Discussions & Support',
   },
   '/reviews/': {
-    title: 'ARC Raiders Reviews | Verified Buyer Feedback',
-    description:
-      'Read ARC Raiders reviews on loader setup, ESP clarity, aim tuning & support after patches. Filter by Lite, Pro, utilities, rating, or date.',
-    h1: 'ARC Raiders Reviews',
+    title: 'DayZ Hacks Reviews | Customer Feedback and Ratings',
+    description: 'Browse customer feedback about DayZ hacks setup, features and support. Filter reviews by product or rating and read the review policy.',
+    h1: 'DayZ hacks Reviews',
     h2: 'Buyer ratings and feedback',
   },
   '/faq/': {
-    title: 'ARC Raiders Cheats FAQ | Tiers & Ban Risk',
-    description:
-      'ARC Raiders cheats FAQ—Lite vs Pro, checkout, Windows specs, HWID vs account bans & when to pause after patches. Read before you pay.',
-    h1: 'ARC Raiders Cheats FAQ',
+    title: 'DayZ Product FAQ | Plans, Setup and Account Risk',
+    description: 'Get answers about DayZ product plans, setup, checkout, compatibility and account risk. Review common questions before making a purchase.',
+    h1: 'DayZ Hacks FAQ',
     h2: 'Setup, loader & recovery',
   },
   '/terms/': {
-    title: 'Terms of Sale | ARC Raiders Cheats Store',
-    description:
-      'Terms for ARC Raiders cheat licenses—digital delivery, refunds, acceptable use & chargebacks. Review before checkout on cheatsarcraiders.net.',
-    h1: 'ARC Raiders Cheats Terms of Sale',
+    title: 'DayZ Store Terms | Digital Access and Refunds',
+    description: 'Review dayz-hacks.net terms for digital access, delivery, refunds, acceptable use and payment disputes before placing an order.',
+    h1: 'DayZ Store Terms of Sale',
   },
   '/about/': {
-    title: 'About cheatsarcraiders.net | ARC Raiders Store',
-    description:
-      'Who runs cheatsarcraiders.net—ARC Raiders product guides, loader status policy, support channels & how we write honest compatibility copy.',
-    h1: 'About Buy ARC Raiders Cheats',
+    title: 'About dayz-hacks.net | DayZ Guides and Support',
+    description: 'Learn about dayz-hacks.net, our DayZ product information, status updates, support channels and approach to compatibility claims.',
+    h1: 'About DayZ Hacks and dayz-hacks.net',
   },
   '/status/': {
-    title: 'ARC Raiders Cheat Status | Loader & Undetected',
-    description:
-      'Live ARC Raiders cheat status—Online, Updating or Offline per product. Check undetected labels after Denuvo, Anybrain or patch-day before launch.',
-    h1: 'ARC Raiders Cheats Loader Status',
+    title: 'DayZ Product Status | Availability and Updates',
+    description: 'Check current DayZ product availability and update status before setup. Status can change after game updates; no label guarantees account safety.',
+    h1: 'DayZ Product Status and Availability',
   },
   '/support/': {
-    title: 'ARC Raiders Support | Loader & Checkout Help',
-    description:
-      'Contact ARC Raiders cheat support for loader access, checkout and setup errors. Bring order ID, game version and the exact error text for faster help.',
-    h1: 'ARC Raiders Cheats Support',
+    title: 'DayZ Hacks Support | Setup, Access and Checkout',
+    description: 'Get help with DayZ hacks access, setup or checkout. Include your order ID, game version and exact error message for a faster response.',
+    h1: 'DayZ hacks Support',
     h2: 'Loader, checkout & setup help',
   },
   '/privacy/': {
-    title: 'Privacy Policy | cheatsarcraiders.net',
-    description:
-      'Privacy policy for cheatsarcraiders.net—analytics, support tickets & checkout partner data. See what we collect and how to request deletion.',
+    title: 'Privacy Policy | dayz-hacks.net Data Practices',
+    description: 'Read how dayz-hacks.net handles analytics, support messages and checkout partner data, and learn how to request access or deletion.',
     h1: 'Privacy Policy',
   },
   '/404/': {
-    title: 'Page Not Found | ARC Raiders Cheats',
-    description:
-      'That ARC Raiders URL is missing. Return home for cheats & ESP, open guides, check loader status, or contact support for checkout help.',
-    h1: 'Page not found',
+    title: 'Page Not Found | DayZ Product Help',
+    description: 'This page could not be found. Browse DayZ product guides, check current status, return to the store or contact support for help.',
+    h1: 'DayZ Page Not Found',
   },
 };
 

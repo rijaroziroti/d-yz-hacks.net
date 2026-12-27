@@ -11,7 +11,7 @@ import SiteFaqSection from '../components/SiteFaqSection.astro';
 import { getReviewsHubPageFaqs } from '../data/faq';
 
 const seo = resolvePageSeo('/reviews/');
-const pageH1 = getPageH1('/reviews/') ?? 'ARC Raiders Cheats Reviews';
+const pageH1 = getPageH1('/reviews/') ?? 'DayZ Hacks Reviews';
 const pageH2 = getPageH2('/reviews/') ?? 'Buyer Ratings and Feedback';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -28,7 +28,7 @@ const initials = (name: string) =>
     .slice(0, 2)
     .toUpperCase();
 const productLabel = (product: string) =>
-  product.replace(/^ARC Raiders /, 'WF ').replace('Skin Unlock', 'Skin Changer');
+  product.replace(/^DayZ /, 'WF ').replace('Skin Unlock', 'Skin Changer');
 const reviewTag = (product: string) => {
   const p = product.toLowerCase();
   if (p.includes('spoofer')) return 'HWID';

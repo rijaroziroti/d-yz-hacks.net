@@ -16,9 +16,9 @@ import ProductGalleryFlipSection from '../../../components/product/ProductGaller
 import SiteFaqSection from '../../../components/SiteFaqSection.astro';
 import { getProductsHubPageFaqs } from '../../../data/faq';
 
-const seo = resolvePageSeo('/products/arc-raiders-cheats/');
-const pageH1 = getPageH1('/products/arc-raiders-cheats/') ?? t.products.title;
-const pageH2 = getPageH2('/products/arc-raiders-cheats/') ?? t.products.heading;
+const seo = resolvePageSeo('/products/dayz-cheats/');
+const pageH1 = getPageH1('/products/dayz-cheats/') ?? t.products.title;
+const pageH2 = getPageH2('/products/dayz-cheats/') ?? t.products.heading;
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Products', path: productHub.path },
@@ -51,7 +51,7 @@ const breadcrumbs = [
         class="mt-6"
         h1={pageH1}
         accent={pageH2}
-        description={`${t.products.subtitle} Compare tiers below, then scroll to see what each module unlocks for ARC Raiders and anti-cheat-backed servers.`}
+        description={`${t.products.subtitle} Compare tiers below, then scroll to see what each module unlocks for DayZ and anti-cheat-backed servers.`}
       />
 
       <div class="catalog-grid catalog-grid--products-hub mt-10">
@@ -88,6 +88,6 @@ const breadcrumbs = [
   </div>
 
   <div class="mx-auto max-w-6xl px-5 pb-16">
-    <SeoRelatedLinks title="More ARC Raiders cheat resources" />
+    <SeoRelatedLinks title="More DayZ cheat resources" />
   </div>
 </BaseLayout>

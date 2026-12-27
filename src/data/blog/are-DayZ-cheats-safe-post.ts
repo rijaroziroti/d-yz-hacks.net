@@ -1,17 +1,17 @@
 import type { BlogPostFull } from './types';
 
-export const areArcRaidersCheatsSafePost: BlogPostFull = {
+export const areDayZCheatsSafePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Are ARC Raiders Cheats Safe? Honest Ban Risk Before You Buy',
-  slug: 'are-arc-raiders-cheats-safe',
+  title: 'Are DayZ Cheats Safe? Honest Ban Risk Before You Buy',
+  slug: 'are-DayZ-cheats-safe',
   featured: true,
-  seoTitle: 'Are ARC Raiders Cheats Safe? | Ban Risk and Responsible Use',
-  image: '/images/blog/arc-raiders-shot-2.webp',
-  imageAlt: 'ARC Raiders hunt with ESP overlays on PC',
-  desc: 'What safe means on cheatsarcraiders.net: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
+  seoTitle: 'Are DayZ Cheats Safe? | Ban Risk and Responsible Use',
+  image: '/images/blog/DayZ-shot-2.webp',
+  imageAlt: 'DayZ hunt with ESP overlays on PC',
+  desc: 'What safe means on dayz-hacks.net: maintained builds, honest status labels, HWID vs account bans, and how to use overlays without hype or fake guarantees.',
   date: 'Dec 12, 2026',
   readTime: '7 min read',
-  author: 'Editorial team',
+  author: 'Alex Mercer',
   faqs: [
     {
       q: 'Does safe mean I cannot be banned?',
@@ -29,11 +29,11 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
   body: [
     {
       type: 'p',
-      text: 'If you are comparing ARC Raiders cheats before checkout, you want two answers: will this run on my PC today, and what happens if EAC or a report goes wrong. This page is both, without fear bait and without promising invisibility.',
+      text: 'If you are comparing DayZ cheats before checkout, you want two answers: will this run on my PC today, and what happens if EAC or a report goes wrong. This page is both, without fear bait and without promising invisibility.',
     },
     {
       type: 'p',
-      text: 'Check [status page](/status/), read the sections below, then open the [products hub](/products/arc-raiders-cheats/) when you are fine with how we ship and update builds.',
+      text: 'Check [status page](/status/), read the sections below, then open the [products hub](/products/dayz-cheats/) when you are fine with how we ship and update builds.',
     },
     {
       type: 'h2',
@@ -41,7 +41,7 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Safety on cheatsarcraiders.net is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after ARC Raiders Steam updates. It is not a promise that anti-cheat will never react.',
+      text: 'Safety on dayz-hacks.net is about process: encrypted portal delivery, Online / Updating / Offline labels, and builds retested after DayZ Steam updates. It is not a promise that anti-cheat will never react.',
     },
     {
       type: 'ul',
@@ -54,7 +54,7 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Loader layout and external vs internal risk are in [external delivery](/blog/external/) and [undetected labels](/blog/undetected-arc-raiders-cheats/). Helpful context, not immunity from platform rules.',
+      text: 'Loader layout and external vs internal risk are in [external delivery](/blog/external/) and [undetected labels](/blog/undetected-DayZ-cheats/). Helpful context, not immunity from platform rules.',
     },
     {
       type: 'h2',
@@ -62,11 +62,11 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Buy for the job, not the longest feature list. Player and operator ESP plus map overlay cover most match-awareness and positioning questions. Aim assist and soft aim are for when you already see fights but lose in melee. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
+      text: 'Choose a product for the raid features you will actually use. Player awareness and court view settings help with positioning and passing reads. Shot assistance is a separate consideration when release timing is your main concern. Skin preview, UGC appeals, and HWID tools are separate products with separate checkouts.',
     },
     {
       type: 'p',
-      text: 'Module lists live on [product details](/products/arc-raiders-cheats/details/) and in the [feature overview](/blog/features/). Calm ESP presets often survive longer sessions than turning on every combat toggle day one.',
+      text: 'Module lists live on [product details](/products/dayz-cheats/details/) and in the [feature overview](/blog/features/). Calm ESP presets often survive longer sessions than turning on every combat toggle day one.',
     },
     {
       type: 'h2',
@@ -83,14 +83,14 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Separate license from the main cheat. Checkout on the [HWID product page](/products/arc-raiders-cheats/hwid-spoofer/).',
+        'Separate license from the main cheat. Checkout on the [HWID product page](/products/dayz-cheats/hwid-spoofer/).',
         'Follow the guide step by step. Do not stack random cleaners from unknown sites.',
         'We do not guarantee unbans or that past sanctions disappear.',
       ],
     },
     {
       type: 'p',
-      text: 'Appeal organization is [UGC](/products/arc-raiders-cheats/ugc/). Compare paths in [HWID vs new account](/blog/hwid/).',
+      text: 'Appeal organization is [UGC](/products/dayz-cheats/ugc/). Compare paths in [HWID vs new account](/blog/hwid/).',
     },
     {
       type: 'h2',
@@ -118,7 +118,7 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'Good sessions start with status, a fresh portal download, and presets you already tested. When ARC Raiders patches, expect Updating until a compatible build returns Online.',
+      text: 'Good sessions start with status, a fresh portal download, and presets you already tested. When DayZ patches, expect Updating until a compatible build returns Online.',
     },
     {
       type: 'ul',
@@ -131,17 +131,17 @@ export const areArcRaidersCheatsSafePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'We support Windows 10 and 11 with ARC Raiders on Steam. Close conflicting overlays on first launch. More setup detail: [features](/blog/features/) and [portal access](/blog/use-codes/).',
+      text: 'We support Windows 10 and 11 with DayZ on Steam. Close conflicting overlays on first launch. More setup detail: [features](/blog/features/) and [portal access](/blog/use-codes/).',
     },
     {
       type: 'cta',
       title: 'Ready when support confirms availability',
       text: 'Compare modules on the products hub. Checkout when you accept the risk and support confirms availability.',
-      href: '/products/arc-raiders-cheats/',
+      href: '/products/dayz-cheats/',
     },
     {
       type: 'p',
-      text: 'Related: [patch-day checklist](/blog/patch-day/) · [status labels](/blog/arc-raiders-anti-cheat-undetected/) · [buy guide](/blog/buy-guide/).',
+      text: 'Related: [patch-day checklist](/blog/patch-day/) · [status labels](/blog/DayZ-anti-cheat-undetected/) · [buy guide](/blog/buy-guide/).',
     },
   ],
 };

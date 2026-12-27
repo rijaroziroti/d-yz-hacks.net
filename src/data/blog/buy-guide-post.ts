@@ -2,12 +2,12 @@ import type { BlogPostFull } from './types';
 
 export const buyGuidePost: BlogPostFull = {
   tag: 'Guides',
-  title: 'Is a ARC Raiders Cheat Subscription Worth It?',
+  title: 'Is a DayZ Cheat Subscription Worth It?',
   slug: 'buy-guide',
-  seoTitle: 'Is a ARC Raiders Cheat Subscription Worth It? | Buyer Guide',
-  image: '/images/blog/arc-raiders-shot-4.webp',
-  imageAlt: 'ARC Raiders match with player ESP markers on PC',
-  desc: 'When a rolling license on cheatsarcraiders.net makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
+  seoTitle: 'Is a DayZ Cheat Subscription Worth It? | Buyer Guide',
+  image: '/images/blog/DayZ-shot-4.webp',
+  imageAlt: 'DayZ match with player ESP markers on PC',
+  desc: 'When a rolling license on dayz-hacks.net makes sense, what the portal actually delivers, and how to avoid paying while EAC or the loader is still catching up after a patch.',
   date: 'Dec 12, 2026',
   readTime: '6 min read',
   author: 'Editorial team',
@@ -15,7 +15,7 @@ export const buyGuidePost: BlogPostFull = {
   faqs: [
     {
       q: 'Is a subscription better than a one-time key?',
-      a: 'Compare the current license term, update policy, support and price. Ask support to confirm ARC Raiders compatibility before buying or renewing.',
+      a: 'Compare the current license term, update policy, support and price. Ask support to confirm DayZ compatibility before buying or renewing.',
     },
     {
       q: 'Do I need every module turned on?',
@@ -23,13 +23,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       q: 'What if a patch breaks the cheat?',
-      a: 'Stop using third-party software until support confirms compatibility with the new ARC Raiders version. A status label alone does not guarantee safety.',
+      a: 'Stop using third-party software until support confirms compatibility with the new DayZ version. A status label alone does not guarantee safety.',
     },
   ],
   body: [
     {
       type: 'p',
-      text: 'A ARC Raiders subscription makes sense only when its current features, license term and support match how often you play. Check the [status page](/status/) and ask support for the latest compatibility verification before buying. If you play rarely, compare the total cost with the time you expect to use it.',
+      text: 'A DayZ subscription makes sense only when its current features, license term and support match how often you play. Check the [status page](/status/) and ask support for the latest compatibility verification before buying. If you play rarely, compare the total cost with the time you expect to use it.',
     },
     {
       type: 'h2',
@@ -38,7 +38,7 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'An external loader that tracks current ARC Raiders Steam builds, not a frozen menu from last year.',
+        'An external loader that tracks current DayZ Steam builds, not a frozen menu from last year.',
         'Portal delivery, license on your machine, and cloud presets so reinstalls do not wipe your sliders.',
         'Online, Updating, and Offline labels so you know when not to inject after a patch.',
         'Discord help for portal login, preset tuning, and recovery tools when something breaks.',
@@ -92,8 +92,8 @@ export const buyGuidePost: BlogPostFull = {
     {
       type: 'ul',
       items: [
-        'Ban risk: no vendor sells zero risk. Read [are ARC Raiders cheats safe?](/blog/are-arc-raiders-cheats-safe/) first.',
-        'Hardware flags need the [HWID Spoofer](/products/arc-raiders-cheats/hwid-spoofer/) utility as a separate purchase.',
+        'Ban risk: no vendor sells zero risk. Read [DayZ survival guide](/blog/dayz-survival-guide/) first.',
+        'Hardware flags need the [HWID Spoofer](/products/dayz-cheats/hwid-spoofer/) utility as a separate purchase.',
         'Patch nights: expect downtime while status is Updating; follow the [patch-day checklist](/blog/patch-day/).',
         'Your first week is mostly tuning, not instant wins.',
       ],
@@ -106,7 +106,7 @@ export const buyGuidePost: BlogPostFull = {
       type: 'ul',
       items: [
         'Open [status page](/status/) and Discord #status. confirm availability.',
-        'Read the [products hub](/products/arc-raiders-cheats/) feature list. Utilities are separate checkouts.',
+        'Read the [products hub](/products/dayz-cheats/) feature list. Utilities are separate checkouts.',
         'Use Get access on the site, not random DM links.',
         'Portal login, download the current loader, load a calm preset, test on a low-pop server.',
         'Re-download after hotfixes. Do not trust old installer attachments.',
@@ -118,13 +118,13 @@ export const buyGuidePost: BlogPostFull = {
     },
     {
       type: 'p',
-      text: 'A subscription is worth it if you treat it like a service: pay while you play, pause when status is red, and use modules for a clear job (see the map, win bites, recover hardware). It is not worth it if you want a forever-safe silver bullet or you skip update checks after ARC Raiders patches.',
+      text: 'A subscription is worth it if you treat it like a service: pay while you play, pause when status is red, and use modules for a clear job (see the map, win bites, recover hardware). It is not worth it if you want a forever-safe silver bullet or you skip update checks after DayZ patches.',
     },
     {
       type: 'cta',
       title: 'Check status, then checkout',
       text: 'Open the products hub when Online. Skip sessions while Updating.',
-      href: '/go/arc-raiders/',
+      href: '/go/DayZ/',
     },
     {
       type: 'p',

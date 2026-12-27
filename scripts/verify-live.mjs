@@ -2,15 +2,15 @@
  * Smoke-test production URLs (HTTP status + redirect loop guard).
  * Usage: node scripts/verify-live.mjs [baseUrl]
  */
-const base = (process.argv[2] ?? 'https://cheatsarcraiders.net').replace(/\/$/, '');
+const base = (process.argv[2] ?? 'https://dayz-hacks.net').replace(/\/$/, '');
 const expectedCanonicalOrigin = new URL(base).hostname.endsWith('.workers.dev')
-  ? 'https://cheatsarcraiders.net'
+  ? 'https://dayz-hacks.net'
   : new URL(base).origin;
-const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/arc-raiders-cheats/'];
+const paths = ['/', '/status/', '/robots.txt', '/sitemap-index.xml', '/blog/esp/', '/products/DayZ-cheats/'];
 const fetchOpts = {
   redirect: 'follow',
   headers: {
-    'User-Agent': 'cheatsarcraiders-verify-live/1.0',
+    'User-Agent': 'cheatsDayZ-verify-live/1.0',
     Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
   },
   signal: AbortSignal.timeout(25_000),

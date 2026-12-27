@@ -13,14 +13,14 @@ import { EDITORIAL_FINISHES } from './blog/editorialFinishes';
 import { DETAILED_GUIDES } from './blog/detailedGuides';
 import { KEYWORD_TOPIC_ADDITIONS } from './blog/keywordTopicAdditions';
 import { getEffectiveReadTime } from './blog/meta';
-import { arcRaidersGuideFor } from './blog/arcRaidersGuides';
-import { ARC_RAIDERS_KEYWORD_INTENT_NOTES } from './blog/arcRaidersKeywordIntentNotes';
+import { DayZGuideFor } from './blog/DayZGuides';
+import { DayZ_KEYWORD_INTENT_NOTES } from './blog/DayZKeywordIntentNotes';
 import { GUIDE_PRACTICE_NOTES, GUIDE_EXTRA_NOTES } from './blog/guidePracticeNotes';
 import type { BlogBlock } from './blog/types';
 
 function enrichBlogPost(post: (typeof rawBlogPosts)[number]): (typeof rawBlogPosts)[number] {
-  const arcRaidersGuide = arcRaidersGuideFor(post);
-  if (arcRaidersGuide) return arcRaidersGuide;
+  const DayZGuide = DayZGuideFor(post);
+  if (DayZGuide) return DayZGuide;
   const image = resolveBlogGuideCover(post.slug, post.image);
   const imageAlt = altForBlogCoverPath(image, post.title) || defaultBlogCoverAlt(post.title);
   const body = [
@@ -38,7 +38,7 @@ function enrichBlogPost(post: (typeof rawBlogPosts)[number]): (typeof rawBlogPos
 
 /** All guides with on-domain covers and no inline duplicate images in body. */
 export const blogPosts = rawBlogPosts.map(enrichBlogPost).map((post) => {
-  const keywordNotes = ARC_RAIDERS_KEYWORD_INTENT_NOTES[post.slug] ?? [];
+  const keywordNotes = DayZ_KEYWORD_INTENT_NOTES[post.slug] ?? [];
   const note = GUIDE_PRACTICE_NOTES[post.slug];
   if (!note && keywordNotes.length === 0) return post;
   const body: BlogBlock[] = [

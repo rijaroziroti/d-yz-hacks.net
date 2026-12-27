@@ -7,7 +7,7 @@ export type CheckoutProduct = keyof typeof CHECKOUT;
 
 /** URL slug for /go/[slug]/ checkout redirect pages. */
 export const CHECKOUT_SLUGS: Record<CheckoutProduct, string> = {
-  arcRaiders: 'arcRaiders',
+  DayZ: 'DayZ',
   cloudDma: 'cloud-dma',
   skinChanger: 'skin-changer',
   hwidSpoofer: 'hwid-spoofer',
@@ -23,32 +23,32 @@ function resolveCheckoutProduct(product: CheckoutProduct | string): CheckoutProd
   if (Object.prototype.hasOwnProperty.call(CHECKOUT_SLUG_TO_PRODUCT, product)) {
     return CHECKOUT_SLUG_TO_PRODUCT[product];
   }
-  return 'arcRaiders';
+  return 'DayZ';
 }
 
 /** Direct Zadeyo URL for Get access / Buy buttons. */
-export function checkoutPath(product: CheckoutProduct | string = 'arcRaiders'): string {
+export function checkoutPath(product: CheckoutProduct | string = 'DayZ'): string {
   return CHECKOUT[resolveCheckoutProduct(product)];
 }
 
 /** On-site /go/* hop (middleware redirect only — not used on buy CTAs). */
-export function checkoutHopPath(product: CheckoutProduct | string = 'arcRaiders'): string {
+export function checkoutHopPath(product: CheckoutProduct | string = 'DayZ'): string {
   const slug = CHECKOUT_SLUGS[resolveCheckoutProduct(product)];
   return `/go/${slug}/`;
 }
 
 /** Alias — same as checkoutHopPath. */
-export function checkoutRedirectPath(product: CheckoutProduct = 'arcRaiders'): string {
+export function checkoutRedirectPath(product: CheckoutProduct = 'DayZ'): string {
   return checkoutHopPath(product);
 }
 
 /** External affiliate URL (302 target for /go/*). */
-export function checkoutExternalUrl(product: CheckoutProduct = 'arcRaiders'): string {
+export function checkoutExternalUrl(product: CheckoutProduct = 'DayZ'): string {
   return CHECKOUT[product];
 }
 
-/** default arc raiders tier checkout (Zadeyo). */
-export const PRIMARY_CHECKOUT_PATH = checkoutPath('arcRaiders');
+/** default DayZ tier checkout (Zadeyo). */
+export const PRIMARY_CHECKOUT_PATH = checkoutPath('DayZ');
 
 /** Map internal product slugs to the primary Novaxware checkout (all buy CTAs). */
 export function checkoutForSlug(_slug: string): string {
@@ -56,7 +56,7 @@ export function checkoutForSlug(_slug: string): string {
   if (_slug === 'cloud-dma') return checkoutPath('cloudDma');
   if (_slug === 'unlock-all' || _slug === 'skin-changer') return checkoutPath('skinChanger');
   if (_slug === 'hwid-spoofer') return checkoutPath('hwidSpoofer');
-  return checkoutPath('arcRaiders');
+  return checkoutPath('DayZ');
 }
 
 /** Resolve blog CTA or legacy href values to on-site /go/* hops (never expose affiliate host in HTML). */
@@ -67,7 +67,7 @@ export function resolveCheckoutHref(href: string): string {
     const slug = goMatch[1];
     const product = CHECKOUT_SLUG_TO_PRODUCT[slug];
     if (product) return checkoutPath(product);
-    if (slug === 'arcRaiders') return checkoutPath('arcRaiders');
+    if (slug === 'DayZ') return checkoutPath('DayZ');
   }
 
   if (!href.startsWith('http')) {
@@ -93,13 +93,13 @@ export function resolveCheckoutHref(href: string): string {
     return checkoutPath('cloudDma');
   }
   if (
-    href.includes('arc-raiders-novaxware') ||
-    href.includes('%2Fproducts%2Farc-raiders-novaxware') ||
-    href.includes('arc-raiders-cheats') ||
-    href.includes('%2Fproducts%2Farc raiders') ||
-    href.includes('/products/arc raiders')
+    href.includes('DayZ-novaxware') ||
+    href.includes('%2Fproducts%2FDayZ-novaxware') ||
+    href.includes('DayZ-cheats') ||
+    href.includes('%2Fproducts%2FDayZ') ||
+    href.includes('/products/DayZ')
   ) {
-    return checkoutPath('arcRaiders');
+    return checkoutPath('DayZ');
   }
 
   return href;

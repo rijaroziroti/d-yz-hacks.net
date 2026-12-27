@@ -20,7 +20,7 @@ jobs:
       - name: Build (IndexNow when INDEXNOW_KEY secret is set)
         env:
           INDEXNOW_KEY: ${{ vars.PRODUCTION_DOMAIN_READY == 'true' && secrets.INDEXNOW_KEY || '' }}
-          INDEXNOW_HOST: cheatsarcraiders.net
+          INDEXNOW_HOST: dayz-hacks.net
         run: npm run build
       - name: Deploy Worker
         if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
@@ -43,4 +43,4 @@ jobs:
         if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' && vars.PRODUCTION_DOMAIN_READY == 'true' }}
         env:
           PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
-        run: node scripts/audit-post-deploy.mjs https://cheatsarcraiders.net
+        run: node scripts/audit-post-deploy.mjs https://dayz-hacks.net

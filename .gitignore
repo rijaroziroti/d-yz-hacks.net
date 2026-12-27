@@ -9,8 +9,6 @@ docs/lighthouse-*.json
 
 # build output
 dist/
-league-submission.zip
-arc-raiders-submission.zip
 *-submission.zip
 # generated types
 .astro/
