@@ -1,5 +1,7 @@
 # dayz-hacks.net — DayZ Cheats
 
+GitHub repository: `d-yz-hacks.net`.
+
 Storefront for **DayZ** on Windows PC: product information, guides, reviews, and availability updates.
 
 - **Domain:** [dayz-hacks.net](https://dayz-hacks.net)
@@ -15,4 +17,4 @@ Before uploading the project folder:
 
 1. Run `npm run submission:check` — verifies **no file > 100 MB** and total **< 100 MB** (excludes `node_modules`, `dist`, `.astro`, `.git`).
 2. Do **not** include `node_modules/` or `dist/` in classroom/host uploads; reviewers run `npm install` and `npm run build` locally.
-3. Brand source PNG lives in `assets/` (gitignored); shipped favicons/logos are under `public/`.
+3. Brand source PNG is `public/images/dayz-site-logo.png`; generated favicons/logos are under `public/`.
