@@ -13,7 +13,9 @@ workers_dev = true
 [vars]
 INDEXNOW_HOST = "dayz-hacks.net"
 
-# Build is run in CI before `wrangler deploy` — avoid double-build here (faster, clearer logs).
+# Build the Astro site before deploying its generated `dist` assets.
+[build]
+command = "npm run build"
 
 [assets]
 directory = "./dist"
