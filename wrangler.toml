@@ -3,7 +3,7 @@
 # Keep the future dayz-hacks.net canonical URLs in the generated site.
 # Add custom-domain routes only after the domain's Cloudflare zone is active.
 # run_worker_first keeps checkout redirects and security headers active.
-name = "che-t-DayZ-net"
+name = "che-t-dayz-net"
 main = "src/worker.ts"
 compatibility_date = "2026-10-26"
 workers_dev = true
